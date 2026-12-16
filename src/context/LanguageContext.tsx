@@ -21,7 +21,7 @@ const translations: Record<Language, Record<string, string>> = {
     'nav.artstation': 'ArtStation',
 
     // Hero
-    'hero.badge': '3D ARTIST // HARD SURFACE & VEHICLES',
+    'hero.badge': 'Hard Surface & Vehicle Artist',
     'hero.title1': 'MICHAŁ',
     'hero.title2': 'MOLENDA',
     'hero.desc': 'Specialized in complex mechanical forms, vehicle architecture, environment props, and real-time game art pipelines. Combining technical precision with cinematic visual fidelity.',
@@ -101,7 +101,7 @@ const translations: Record<Language, Record<string, string>> = {
     'nav.artstation': 'ArtStation',
 
     // Hero
-    'hero.badge': '3D ARTIST // HARD SURFACE & POJAZDY',
+    'hero.badge': 'Hard Surface & Vehicle Artist',
     'hero.title1': 'MICHAŁ',
     'hero.title2': 'MOLENDA',
     'hero.desc': 'Specjalizacja w zaawansowanych konstrukcjach mechanicznych, pojazdach, rekwizytach środowiskowych oraz optymalizacji pod silniki gier (Real-time). Łączę techniczną precyzję z kinową jakością wizualną.',
