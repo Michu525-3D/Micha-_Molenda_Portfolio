@@ -48,7 +48,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCV, isCVOpen = false }) =>
               MICHAŁ MOLENDA
             </span>
             <span className="text-[10px] uppercase font-mono-tech tracking-widest text-[#94a3b8]">
-              3D Artist // Hard Surface
+              Hard Surface & Vehicle Artist
             </span>
           </div>
         </a>

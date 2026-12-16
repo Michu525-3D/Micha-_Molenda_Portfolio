@@ -79,6 +79,7 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
           { url: '/projects/biogenesis/gallery-1.jpg', caption: 'Hard surface structural elements & level mood' },
           { url: '/projects/biogenesis/video-1.mp4', caption: 'BioGenesis logo animation' },
           { url: '/projects/biogenesis/video-2.mp4', caption: 'BioGenesis video showcase' },
+          { url: '/projects/biogenesis/video-3.mp4', caption: 'BioGenesis video showcase #2' },
           { url: '/projects/biogenesis/gallery-2.jpg', caption: 'Biological environment layout & lighting passes' },
           { url: '/projects/biogenesis/gallery-3.jpg', caption: 'Mechanical prop wireframe & texturing' }
         ]
@@ -315,7 +316,10 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
           { url: '/projects/fan-project-of-venom/gallery-4.jpg', caption: 'Upper body front detail render' },
           { url: '/projects/fan-project-of-venom/gallery-5.jpg', caption: 'Turnaround wireframe topology' },
           { url: '/projects/fan-project-of-venom/gallery-6.jpg', caption: 'Back detail render' },
-          { url: '/projects/fan-project-of-venom/video-1.mp4', caption: 'Venom 3D turnaround video' }
+          { url: '/projects/fan-project-of-venom/video-1.mp4', caption: 'Venom 3D turnaround video' },
+          { url: '/projects/fan-project-of-venom/gallery-7.jpg', caption: 'ZBrush clay sculpt' },
+          { url: '/projects/fan-project-of-venom/gallery-8.jpg', caption: 'Head & teeth close-up render' },
+          { url: '/projects/fan-project-of-venom/gallery-9.jpg', caption: 'Blender viewport & shading' }
         ]
       },
       featured: false
@@ -346,7 +350,9 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
           { url: '/projects/salaveidari-hrafngar/gallery-2.jpg', caption: 'Moodboard & backstory' },
           { url: '/projects/salaveidari-hrafngar/gallery-3.jpg', caption: 'Character concept & description' },
           { url: '/projects/salaveidari-hrafngar/gallery-4.jpg', caption: 'High-poly clay turnaround' },
-          { url: '/projects/salaveidari-hrafngar/gallery-5.jpg', caption: 'Wireframe topology turnaround' }
+          { url: '/projects/salaveidari-hrafngar/gallery-5.jpg', caption: 'Wireframe topology turnaround' },
+          { url: '/projects/salaveidari-hrafngar/gallery-6.jpg', caption: 'Final textured character render' },
+          { url: '/projects/salaveidari-hrafngar/gallery-7.jpg', caption: 'Final presentation sheet' }
         ]
       },
       featured: false
@@ -514,6 +520,7 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
           { url: '/projects/biogenesis/gallery-1.jpg', caption: 'Elementy konstrukcyjne hard-surface i klimat poziomu' },
           { url: '/projects/biogenesis/video-1.mp4', caption: 'Animacja logo BioGenesis' },
           { url: '/projects/biogenesis/video-2.mp4', caption: 'Prezentacja wideo BioGenesis' },
+          { url: '/projects/biogenesis/video-3.mp4', caption: 'Prezentacja wideo BioGenesis #2' },
           { url: '/projects/biogenesis/gallery-2.jpg', caption: 'Układ środowiska biologicznego i przebiegi oświetlenia' },
           { url: '/projects/biogenesis/gallery-3.jpg', caption: 'Siatka wireframe i teksturowanie rekwizytu mechanicznego' }
         ]
@@ -747,7 +754,10 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
           { url: '/projects/fan-project-of-venom/gallery-4.jpg', caption: 'Upper body front detail render' },
           { url: '/projects/fan-project-of-venom/gallery-5.jpg', caption: 'Turnaround wireframe topology' },
           { url: '/projects/fan-project-of-venom/gallery-6.jpg', caption: 'Back detail render' },
-          { url: '/projects/fan-project-of-venom/video-1.mp4', caption: 'Venom 3D turnaround video' }
+          { url: '/projects/fan-project-of-venom/video-1.mp4', caption: 'Venom 3D turnaround video' },
+          { url: '/projects/fan-project-of-venom/gallery-7.jpg', caption: 'ZBrush clay sculpt' },
+          { url: '/projects/fan-project-of-venom/gallery-8.jpg', caption: 'Head & teeth close-up render' },
+          { url: '/projects/fan-project-of-venom/gallery-9.jpg', caption: 'Blender viewport & shading' }
         ]
       },
       featured: false
@@ -778,7 +788,9 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
           { url: '/projects/salaveidari-hrafngar/gallery-2.jpg', caption: 'Moodboard & backstory' },
           { url: '/projects/salaveidari-hrafngar/gallery-3.jpg', caption: 'Character concept & description' },
           { url: '/projects/salaveidari-hrafngar/gallery-4.jpg', caption: 'High-poly clay turnaround' },
-          { url: '/projects/salaveidari-hrafngar/gallery-5.jpg', caption: 'Wireframe topology turnaround' }
+          { url: '/projects/salaveidari-hrafngar/gallery-5.jpg', caption: 'Wireframe topology turnaround' },
+          { url: '/projects/salaveidari-hrafngar/gallery-6.jpg', caption: 'Final textured character render' },
+          { url: '/projects/salaveidari-hrafngar/gallery-7.jpg', caption: 'Final presentation sheet' }
         ]
       },
       featured: false
