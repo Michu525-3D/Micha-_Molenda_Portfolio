@@ -314,7 +314,8 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
           { url: '/projects/fan-project-of-venom/gallery-3.jpg', caption: 'Front wireframe topology' },
           { url: '/projects/fan-project-of-venom/gallery-4.jpg', caption: 'Upper body front detail render' },
           { url: '/projects/fan-project-of-venom/gallery-5.jpg', caption: 'Turnaround wireframe topology' },
-          { url: '/projects/fan-project-of-venom/gallery-6.jpg', caption: 'Back detail render' }
+          { url: '/projects/fan-project-of-venom/gallery-6.jpg', caption: 'Back detail render' },
+          { url: '/projects/fan-project-of-venom/video-1.mp4', caption: 'Venom 3D turnaround video' }
         ]
       },
       featured: false
@@ -745,7 +746,8 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
           { url: '/projects/fan-project-of-venom/gallery-3.jpg', caption: 'Front wireframe topology' },
           { url: '/projects/fan-project-of-venom/gallery-4.jpg', caption: 'Upper body front detail render' },
           { url: '/projects/fan-project-of-venom/gallery-5.jpg', caption: 'Turnaround wireframe topology' },
-          { url: '/projects/fan-project-of-venom/gallery-6.jpg', caption: 'Back detail render' }
+          { url: '/projects/fan-project-of-venom/gallery-6.jpg', caption: 'Back detail render' },
+          { url: '/projects/fan-project-of-venom/video-1.mp4', caption: 'Venom 3D turnaround video' }
         ]
       },
       featured: false

@@ -340,20 +340,6 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                 </div>
               </div>
 
-              {/* Instructions for replacing renders */}
-              <div className="p-4 rounded-lg bg-blue-500/5 border border-blue-500/20 text-xs font-mono-tech text-gray-400 space-y-1.5">
-                <div className="text-blue-400 font-semibold flex items-center gap-1.5">
-                  <ImageIcon className="w-3.5 h-3.5" />
-                  Asset Directory
-                </div>
-                <p>
-                  Place your high-res renders into folder: <br />
-                  <code className="text-white text-[11px] bg-black/40 px-1 py-0.5 rounded">
-                    public/projects/{project.id}/
-                  </code>
-                </p>
-              </div>
-
             </div>
 
           </div>

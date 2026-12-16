@@ -136,7 +136,7 @@ const translations: Record<Language, Record<string, string>> = {
     // About
     'about.badge': 'PROFIL I FILOZOFIA TWÓRCZA',
     'about.title': 'O MNIE',
-    'about.p1': 'Jestem 3D Artistą skupionym na Hard Surface, projektowaniu pojazdów i produkcji zoptymalizowanych modeli Real-Time dla gier i aplikacji interaktywnych.',
+    'about.p1': 'Jestem 3D Artystą skupionym na Hard Surface, projektowaniu pojazdów i produkcji zoptymalizowanych modeli Real-Time dla gier i aplikacji interaktywnych.',
     'about.p2': 'Mój proces łączy inżynieryjną precyzję modeli high-poly ze zoptymalizowaną siatką low-poly pod gry, efektywnym rozłożeniem UV i realistycznym teksturowaniem PBR. Prywatnie jestem pasjonatem militariów oraz pożarnictwa.',
     'about.specTitle': 'GŁÓWNE SPECJALIZACJE',
     'about.spec1': 'Modelowanie High & Low poly z zachowaniem zasad subdivision i precyzyjnych fazowań',
