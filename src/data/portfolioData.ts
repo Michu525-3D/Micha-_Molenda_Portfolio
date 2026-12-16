@@ -258,7 +258,7 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
       ],
       tools: ['Unreal Engine Sequencer', 'Blender', 'After Effects', 'Premiere Pro / DaVinci Resolve'],
       images: {
-        hero: 'https://img.youtube.com/vi/6Rrkdit4oDw/hqdefault.jpg',
+        hero: '/projects/cinematics-editing/war-thunder-thumb.jpg',
         gallery: [
           { url: 'https://www.youtube.com/watch?v=6Rrkdit4oDw', caption: 'Cinematic #1', thumbnail: '/projects/cinematics-editing/war-thunder-thumb.jpg' },
           { url: 'https://youtu.be/WDvKgXudQ_I', caption: 'Cinematic #2', thumbnail: '/projects/cinematics-editing/war-thunder-thumb.jpg' },
@@ -270,7 +270,8 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
           { url: 'https://www.youtube.com/shorts/46OohtQLxY4?feature=share', caption: 'YouTube Short #5' },
           { url: 'https://www.tiktok.com/@energydronepl/video/7699141286133009696?is_from_webapp=1&sender_device=pc', caption: 'TikTok #1' },
           { url: 'https://www.tiktok.com/@energydronepl/video/7600905654504541462?is_from_webapp=1&sender_device=pc&web_id=7688805638134122006', caption: 'TikTok #2' },
-          { url: 'https://www.tiktok.com/@energydronepl/video/7576282655348559126?is_from_webapp=1&sender_device=pc&web_id=7688805638134122006', caption: 'TikTok #3' }
+          { url: 'https://www.tiktok.com/@energydronepl/video/7576282655348559126?is_from_webapp=1&sender_device=pc&web_id=7688805638134122006', caption: 'TikTok #3' },
+          { url: 'https://drive.google.com/file/d/19QJ5K2gtOu43zqOZP1HrAUeDmZOcBJOr/view?usp=sharing', caption: 'Cinematic #4 (Google Drive)' }
         ]
       },
       featured: false
@@ -614,7 +615,7 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
       ],
       tools: ['Unreal Engine Sequencer', 'Blender', 'After Effects', 'Premiere Pro / DaVinci Resolve'],
       images: {
-        hero: 'https://img.youtube.com/vi/6Rrkdit4oDw/hqdefault.jpg',
+        hero: '/projects/cinematics-editing/war-thunder-thumb.jpg',
         gallery: [
           { url: 'https://www.youtube.com/watch?v=6Rrkdit4oDw', caption: 'Cinematic #1', thumbnail: '/projects/cinematics-editing/war-thunder-thumb.jpg' },
           { url: 'https://youtu.be/WDvKgXudQ_I', caption: 'Cinematic #2', thumbnail: '/projects/cinematics-editing/war-thunder-thumb.jpg' },
@@ -626,7 +627,8 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
           { url: 'https://www.youtube.com/shorts/46OohtQLxY4?feature=share', caption: 'YouTube Short #5' },
           { url: 'https://www.tiktok.com/@energydronepl/video/7699141286133009696?is_from_webapp=1&sender_device=pc', caption: 'TikTok #1' },
           { url: 'https://www.tiktok.com/@energydronepl/video/7600905654504541462?is_from_webapp=1&sender_device=pc&web_id=7688805638134122006', caption: 'TikTok #2' },
-          { url: 'https://www.tiktok.com/@energydronepl/video/7576282655348559126?is_from_webapp=1&sender_device=pc&web_id=7688805638134122006', caption: 'TikTok #3' }
+          { url: 'https://www.tiktok.com/@energydronepl/video/7576282655348559126?is_from_webapp=1&sender_device=pc&web_id=7688805638134122006', caption: 'TikTok #3' },
+          { url: 'https://drive.google.com/file/d/19QJ5K2gtOu43zqOZP1HrAUeDmZOcBJOr/view?usp=sharing', caption: 'Cinematic #4 (Google Drive)' }
         ]
       },
       featured: false

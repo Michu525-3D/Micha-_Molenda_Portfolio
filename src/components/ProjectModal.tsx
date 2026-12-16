@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import type { Project } from '../data/portfolioData';
-import { X, Cpu, CheckCircle2, Image as ImageIcon } from 'lucide-react';
+import { X, Cpu, CheckCircle2, Image as ImageIcon, Maximize2 } from 'lucide-react';
 import { ProjectImage } from './ProjectImage';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -11,12 +11,20 @@ interface ProjectModalProps {
 
 export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) => {
   const [activeImageIndex, setActiveImageIndex] = useState<number>(0);
+  const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
   const { t } = useLanguage();
 
   useEffect(() => {
     setActiveImageIndex(0);
+    setIsFullscreen(false);
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
+      if (e.key === 'Escape') {
+        setIsFullscreen((prev) => {
+          if (prev) return false;
+          onClose();
+          return false;
+        });
+      }
     };
     if (project) {
       document.body.style.overflow = 'hidden';
@@ -101,11 +109,27 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                     />
                   );
                 }
+                const gdMatch = currentDisplayImage.url.match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/);
+                if (gdMatch) {
+                  return (
+                    <iframe
+                      key={currentDisplayImage.url}
+                      src={`https://drive.google.com/file/d/${gdMatch[1]}/preview`}
+                      title={currentDisplayImage.caption}
+                      allow="autoplay"
+                      allowFullScreen
+                      className="w-full aspect-video max-h-[55vh] bg-black"
+                    />
+                  );
+                }
                 if (currentDisplayImage.url.toLowerCase().endsWith('.mp4')) {
+                  const videoSrc = currentDisplayImage.url.startsWith('/')
+                    ? `${import.meta.env.BASE_URL}${currentDisplayImage.url.replace(/^\//, '')}`
+                    : currentDisplayImage.url;
                   return (
                     <video
-                      key={currentDisplayImage.url}
-                      src={currentDisplayImage.url}
+                      key={videoSrc}
+                      src={videoSrc}
                       controls
                       autoPlay
                       loop
@@ -116,14 +140,23 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                   );
                 }
                 return (
-                  <ProjectImage
-                    src={currentDisplayImage.url}
-                    alt={currentDisplayImage.caption}
-                    title={project.title}
-                    category={project.category}
-                    aspectRatio="wide"
-                    className="w-full max-h-[55vh]"
-                  />
+                  <div
+                    onClick={() => setIsFullscreen(true)}
+                    className="relative cursor-zoom-in group"
+                    title="Kliknij, aby powiększyć"
+                  >
+                    <ProjectImage
+                      src={currentDisplayImage.url}
+                      alt={currentDisplayImage.caption}
+                      title={project.title}
+                      category={project.category}
+                      aspectRatio="wide"
+                      className="w-full max-h-[55vh]"
+                    />
+                    <span className="absolute top-3 right-3 p-2 rounded-lg bg-black/60 border border-white/10 text-gray-300 group-hover:text-[#00e5ff] group-hover:border-[#00e5ff]/40 transition-colors">
+                      <Maximize2 className="w-4 h-4" />
+                    </span>
+                  </div>
                 );
               })()}
               <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent p-4 flex items-center justify-between text-xs font-mono-tech text-gray-300 pointer-events-none">
@@ -149,10 +182,14 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                   {(() => {
                     const ytMatch = img.url.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
                     if (ytMatch) {
+                      const rawThumb = (img as { thumbnail?: string }).thumbnail;
+                      const thumbSrc = rawThumb
+                        ? (rawThumb.startsWith('/') ? `${import.meta.env.BASE_URL}${rawThumb.replace(/^\//, '')}` : rawThumb)
+                        : `https://img.youtube.com/vi/${ytMatch[1]}/hqdefault.jpg`;
                       return (
                         <div className="relative w-full h-full bg-black flex items-center justify-center">
                           <img
-                            src={(img as { thumbnail?: string }).thumbnail || `https://img.youtube.com/vi/${ytMatch[1]}/hqdefault.jpg`}
+                            src={thumbSrc}
                             alt={img.caption}
                             className="w-full h-full object-cover opacity-80"
                           />
@@ -172,11 +209,24 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                         </div>
                       );
                     }
+                    const gdMatch = img.url.match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/);
+                    if (gdMatch) {
+                      return (
+                        <div className="relative w-full h-full bg-[#0d1117] flex items-center justify-center">
+                          <span className="text-[10px] font-mono-tech font-bold text-[#00e5ff]">
+                            ▶ DRIVE
+                          </span>
+                        </div>
+                      );
+                    }
                     if (img.url.toLowerCase().endsWith('.mp4')) {
+                      const thumbVideoSrc = img.url.startsWith('/')
+                        ? `${import.meta.env.BASE_URL}${img.url.replace(/^\//, '')}`
+                        : img.url;
                       return (
                         <div className="relative w-full h-full bg-black flex items-center justify-center">
                           <video
-                            src={img.url}
+                            src={thumbVideoSrc}
                             muted
                             playsInline
                             preload="metadata"
@@ -322,6 +372,31 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
         </div>
 
       </div>
+
+      {isFullscreen && (
+        <div
+          className="fixed inset-0 z-[100] bg-black/95 backdrop-blur-sm flex items-center justify-center p-4"
+          onClick={() => setIsFullscreen(false)}
+        >
+          <button
+            onClick={() => setIsFullscreen(false)}
+            className="absolute top-4 right-4 p-2.5 rounded-lg bg-white/10 hover:bg-white/20 text-white transition-colors cursor-pointer"
+            aria-label="Zamknij pełny ekran"
+          >
+            <X className="w-6 h-6" />
+          </button>
+          <img
+            src={
+              currentDisplayImage.url.startsWith('/')
+                ? `${import.meta.env.BASE_URL}${currentDisplayImage.url.replace(/^\//, '')}`
+                : currentDisplayImage.url
+            }
+            alt={currentDisplayImage.caption}
+            className="max-w-full max-h-full object-contain rounded-lg"
+            onClick={(e) => e.stopPropagation()}
+          />
+        </div>
+      )}
     </div>
   );
 };
