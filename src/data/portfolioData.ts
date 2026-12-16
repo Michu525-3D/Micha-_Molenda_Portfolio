@@ -135,9 +135,15 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
       images: {
         hero: '/projects/star-wars-rogue-squadron/hero.jpg',
         gallery: [
-          { url: '/projects/star-wars-rogue-squadron/gallery-1.jpg', caption: 'Full starfighter beauty render with cinematic lighting' },
-          { url: '/projects/star-wars-rogue-squadron/gallery-2.jpg', caption: 'Detailed cockpit and thruster mechanical assemblies' },
-          { url: '/projects/star-wars-rogue-squadron/gallery-3.jpg', caption: 'Wireframe and PBR texture map decomposition' }
+          { url: '/projects/star-wars-rogue-squadron/video-1.mp4', caption: 'Gameplay & flight prototype showcase #1' },
+          { url: '/projects/star-wars-rogue-squadron/video-2.mp4', caption: 'Gameplay & flight prototype showcase #2' },
+          { url: '/projects/star-wars-rogue-squadron/video-3.mp4', caption: 'Gameplay & flight prototype showcase #3' },
+          { url: '/projects/star-wars-rogue-squadron/video-4.mp4', caption: 'Gameplay & flight prototype showcase #4' },
+          { url: '/projects/star-wars-rogue-squadron/video-5.mp4', caption: 'Gameplay & flight prototype showcase #5' },
+          { url: '/projects/star-wars-rogue-squadron/video-6.mp4', caption: 'Gameplay & flight prototype showcase #6' },
+          { url: '/projects/star-wars-rogue-squadron/video-7.mp4', caption: 'Gameplay & flight prototype showcase #7' },
+          { url: '/projects/star-wars-rogue-squadron/video-8.mp4', caption: 'Gameplay & flight prototype showcase #8' },
+          { url: '/projects/star-wars-rogue-squadron/video-9.mp4', caption: 'Gameplay & flight prototype showcase #9' }
         ]
       },
       featured: true
@@ -228,6 +234,42 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
           { url: '/projects/furniture-visualization/gallery-1.jpg', caption: 'Contemporary living space arrangement render' },
           { url: '/projects/furniture-visualization/gallery-2.jpg', caption: 'Detailed joinery and fabric texture close-up' },
           { url: '/projects/furniture-visualization/gallery-3.jpg', caption: 'Studio white-box lighting and material passes' }
+        ]
+      },
+      featured: false
+    },
+    {
+      id: 'cinematics-editing',
+      title: 'CINEMATICS CREATION & EDITING',
+      subtitle: 'Directing, Camera Choreography & Video Post-Production',
+      category: 'Cinematics / Video Editing',
+      badge: 'Cinematics',
+      roles: ['Cinematics Artist', 'Video Editor'],
+      clientOrContext: 'Personal & Commercial Projects',
+      summary: 'Directing, rendering, and editing dynamic cinematics, trailers, and promotional video sequences.',
+      description: [
+        'Creation and editing of cinematics combining dynamic camera work, atmospheric lighting, sound design, and pacing tailored for game trailers and showcases.'
+      ],
+      responsibilities: [
+        'Camera choreography and sequencer animation',
+        'Video editing, pacing, and color grading',
+        'Audio synchronization and sound design integration'
+      ],
+      tools: ['Unreal Engine Sequencer', 'Blender', 'After Effects', 'Premiere Pro / DaVinci Resolve'],
+      images: {
+        hero: 'https://img.youtube.com/vi/6Rrkdit4oDw/hqdefault.jpg',
+        gallery: [
+          { url: 'https://www.youtube.com/watch?v=6Rrkdit4oDw', caption: 'Cinematic #1', thumbnail: '/projects/cinematics-editing/war-thunder-thumb.jpg' },
+          { url: 'https://youtu.be/WDvKgXudQ_I', caption: 'Cinematic #2', thumbnail: '/projects/cinematics-editing/war-thunder-thumb.jpg' },
+          { url: 'https://youtu.be/zdVEYFgiFMo', caption: 'Cinematic #3' },
+          { url: 'https://www.youtube.com/shorts/O0tUG8qCAis?feature=share', caption: 'YouTube Short #1' },
+          { url: 'https://www.youtube.com/shorts/QxaYcUbWKgg?feature=share', caption: 'YouTube Short #2' },
+          { url: 'https://www.youtube.com/shorts/tO3puZy8M_0?feature=share', caption: 'YouTube Short #3' },
+          { url: 'https://www.youtube.com/shorts/X7K_kLMuqLg?feature=share', caption: 'YouTube Short #4' },
+          { url: 'https://www.youtube.com/shorts/46OohtQLxY4?feature=share', caption: 'YouTube Short #5' },
+          { url: 'https://www.tiktok.com/@energydronepl/video/7699141286133009696?is_from_webapp=1&sender_device=pc', caption: 'TikTok #1' },
+          { url: 'https://www.tiktok.com/@energydronepl/video/7600905654504541462?is_from_webapp=1&sender_device=pc&web_id=7688805638134122006', caption: 'TikTok #2' },
+          { url: 'https://www.tiktok.com/@energydronepl/video/7576282655348559126?is_from_webapp=1&sender_device=pc&web_id=7688805638134122006', caption: 'TikTok #3' }
         ]
       },
       featured: false
@@ -452,9 +494,15 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
       images: {
         hero: '/projects/star-wars-rogue-squadron/hero.jpg',
         gallery: [
-          { url: '/projects/star-wars-rogue-squadron/gallery-1.jpg', caption: 'Render piękności myśliwca w oświetleniu filmowym' },
-          { url: '/projects/star-wars-rogue-squadron/gallery-2.jpg', caption: 'Detale mechaniczne kokpitu i zespołu silników' },
-          { url: '/projects/star-wars-rogue-squadron/gallery-3.jpg', caption: 'Siatka wireframe i dekompozycja map tekstur PBR' }
+          { url: '/projects/star-wars-rogue-squadron/video-1.mp4', caption: 'Prezentacja prototypu i lotu #1' },
+          { url: '/projects/star-wars-rogue-squadron/video-2.mp4', caption: 'Prezentacja prototypu i lotu #2' },
+          { url: '/projects/star-wars-rogue-squadron/video-3.mp4', caption: 'Prezentacja prototypu i lotu #3' },
+          { url: '/projects/star-wars-rogue-squadron/video-4.mp4', caption: 'Prezentacja prototypu i lotu #4' },
+          { url: '/projects/star-wars-rogue-squadron/video-5.mp4', caption: 'Prezentacja prototypu i lotu #5' },
+          { url: '/projects/star-wars-rogue-squadron/video-6.mp4', caption: 'Prezentacja prototypu i lotu #6' },
+          { url: '/projects/star-wars-rogue-squadron/video-7.mp4', caption: 'Prezentacja prototypu i lotu #7' },
+          { url: '/projects/star-wars-rogue-squadron/video-8.mp4', caption: 'Prezentacja prototypu i lotu #8' },
+          { url: '/projects/star-wars-rogue-squadron/video-9.mp4', caption: 'Prezentacja prototypu i lotu #9' }
         ]
       },
       featured: true
@@ -500,7 +548,8 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
       summary: 'Komercyjne wizualizacje produktowe 3D, animacja motion design, skanowanie 3D, technologia motion capture oraz nowoczesne pipeline reklamowe oparte o AI.',
       description: [
         'Produkcja wysokiej jakości materiałów 3D i kinowych animacji motion graphics na potrzeby ogólnokrajowych kampanii reklamowych w agencji GPD.',
-        'Wykorzystywanie fotogrametrii/skanowania 3D, oczyszczania i dopasowywania danych z optycznego Motion Capture oraz studyjnego oświetlenia do fotorealistycznych renderów.'
+        'Wykorzystywanie fotogrametrii/skanowania 3D, oczyszczania i dopasowywania danych z optycznego Motion Capture oraz studyjnego oświetlenia do fotorealistycznych renderów.',
+        'Na mocy umowy NDA nie mogę publikować materiałów z projektów, nad którymi pracuję lub pracowałem, z wyjątkiem już opublikowanych prac dostępnych na stronach marek Lidl, Orange, CRIVIT oraz PARKSIDE.'
       ],
       responsibilities: [
         'Fotorealistyczne modelowanie produktów, cieniowanie materiałów i rendering studyjny',
@@ -511,11 +560,7 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
       tools: ['Cinema 4D / Blender', 'After Effects', 'Substance 3D', 'Oprogramowanie Photogrammetry / MoCap'],
       images: {
         hero: '/projects/gpd-agency/hero.jpg',
-        gallery: [
-          { url: '/projects/gpd-agency/gallery-1.jpg', caption: 'Fotorealistyczny render produktu komercyjnego' },
-          { url: '/projects/gpd-agency/gallery-2.jpg', caption: 'Szkielet Motion Capture i sekwencja kinetyczna' },
-          { url: '/projects/gpd-agency/gallery-3.jpg', caption: 'Retopologia skanu 3D i cieniowanie proceduralne' }
-        ]
+        gallery: []
       },
       featured: false
     },
@@ -545,6 +590,42 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
           { url: '/projects/furniture-visualization/gallery-1.jpg', caption: 'Współczesna aranżacja strefy dziennej' },
           { url: '/projects/furniture-visualization/gallery-2.jpg', caption: 'Zbliżenie na detale stolarskie i fakturę tkanin' },
           { url: '/projects/furniture-visualization/gallery-3.jpg', caption: 'Studyjne oświetlenie i testy materiałowe clay' }
+        ]
+      },
+      featured: false
+    },
+    {
+      id: 'cinematics-editing',
+      title: 'TWORZENIE I MONTAŻ CINEMATIKÓW',
+      subtitle: 'Reżyseria ujęć, praca kamery i postprodukcja wideo',
+      category: 'Cinematics / Montaż Wideo',
+      badge: 'Cinematiki',
+      roles: ['Cinematics Artist', 'Montażysta Wideo'],
+      clientOrContext: 'Projekty Własne i Komercyjne',
+      summary: 'Tworzenie i montaż dynamicznych scen filmowych, zwiastunów oraz materiałów promocyjnych.',
+      description: [
+        'Kompleksowe tworzenie oraz montaż cinematików łączących dynamiczną pracę kamery, klimatyczne oświetlenie, udźwiękowienie oraz odpowiedni rytm montażu.'
+      ],
+      responsibilities: [
+        'Choreografia kamer i animacja sekwencji',
+        'Montaż wideo, dobór tempa i korekcja barwna (color grading)',
+        'Synchronizacja dźwięku i budowanie atmosfery'
+      ],
+      tools: ['Unreal Engine Sequencer', 'Blender', 'After Effects', 'Premiere Pro / DaVinci Resolve'],
+      images: {
+        hero: 'https://img.youtube.com/vi/6Rrkdit4oDw/hqdefault.jpg',
+        gallery: [
+          { url: 'https://www.youtube.com/watch?v=6Rrkdit4oDw', caption: 'Cinematic #1', thumbnail: '/projects/cinematics-editing/war-thunder-thumb.jpg' },
+          { url: 'https://youtu.be/WDvKgXudQ_I', caption: 'Cinematic #2', thumbnail: '/projects/cinematics-editing/war-thunder-thumb.jpg' },
+          { url: 'https://youtu.be/zdVEYFgiFMo', caption: 'Cinematic #3' },
+          { url: 'https://www.youtube.com/shorts/O0tUG8qCAis?feature=share', caption: 'YouTube Short #1' },
+          { url: 'https://www.youtube.com/shorts/QxaYcUbWKgg?feature=share', caption: 'YouTube Short #2' },
+          { url: 'https://www.youtube.com/shorts/tO3puZy8M_0?feature=share', caption: 'YouTube Short #3' },
+          { url: 'https://www.youtube.com/shorts/X7K_kLMuqLg?feature=share', caption: 'YouTube Short #4' },
+          { url: 'https://www.youtube.com/shorts/46OohtQLxY4?feature=share', caption: 'YouTube Short #5' },
+          { url: 'https://www.tiktok.com/@energydronepl/video/7699141286133009696?is_from_webapp=1&sender_device=pc', caption: 'TikTok #1' },
+          { url: 'https://www.tiktok.com/@energydronepl/video/7600905654504541462?is_from_webapp=1&sender_device=pc&web_id=7688805638134122006', caption: 'TikTok #2' },
+          { url: 'https://www.tiktok.com/@energydronepl/video/7576282655348559126?is_from_webapp=1&sender_device=pc&web_id=7688805638134122006', caption: 'TikTok #3' }
         ]
       },
       featured: false

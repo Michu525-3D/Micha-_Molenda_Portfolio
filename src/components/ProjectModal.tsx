@@ -74,15 +74,59 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           {/* Main Visual Display (Large Viewport) */}
           <div className="space-y-3">
             <div className="relative rounded-lg overflow-hidden border border-white/10 bg-[#050608] shadow-2xl">
-              <ProjectImage
-                src={currentDisplayImage.url}
-                alt={currentDisplayImage.caption}
-                title={project.title}
-                category={project.category}
-                aspectRatio="wide"
-                className="w-full max-h-[55vh]"
-              />
-              <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent p-4 flex items-center justify-between text-xs font-mono-tech text-gray-300">
+              {(() => {
+                const ytMatch = currentDisplayImage.url.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+                if (ytMatch) {
+                  return (
+                    <iframe
+                      key={currentDisplayImage.url}
+                      src={`https://www.youtube.com/embed/${ytMatch[1]}`}
+                      title={currentDisplayImage.caption}
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                      allowFullScreen
+                      className="w-full aspect-video max-h-[55vh] bg-black"
+                    />
+                  );
+                }
+                const ttMatch = currentDisplayImage.url.match(/tiktok\.com\/@[^/]+\/video\/(\d+)/);
+                if (ttMatch) {
+                  return (
+                    <iframe
+                      key={currentDisplayImage.url}
+                      src={`https://www.tiktok.com/embed/v2/${ttMatch[1]}`}
+                      title={currentDisplayImage.caption}
+                      allow="encrypted-media;"
+                      allowFullScreen
+                      className="w-full aspect-video max-h-[55vh] bg-black"
+                    />
+                  );
+                }
+                if (currentDisplayImage.url.toLowerCase().endsWith('.mp4')) {
+                  return (
+                    <video
+                      key={currentDisplayImage.url}
+                      src={currentDisplayImage.url}
+                      controls
+                      autoPlay
+                      loop
+                      muted
+                      playsInline
+                      className="w-full max-h-[55vh] object-contain bg-black"
+                    />
+                  );
+                }
+                return (
+                  <ProjectImage
+                    src={currentDisplayImage.url}
+                    alt={currentDisplayImage.caption}
+                    title={project.title}
+                    category={project.category}
+                    aspectRatio="wide"
+                    className="w-full max-h-[55vh]"
+                  />
+                );
+              })()}
+              <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent p-4 flex items-center justify-between text-xs font-mono-tech text-gray-300 pointer-events-none">
                 <span>{currentDisplayImage.caption}</span>
                 <span className="text-[#00e5ff]">
                   [{activeImageIndex + 1} / {allImages.length}]
@@ -102,14 +146,59 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                       : 'border-white/10 opacity-60 hover:opacity-100 hover:border-white/30'
                   }`}
                 >
-                  <ProjectImage
-                    src={img.url}
-                    alt={img.caption}
-                    title={project.title}
-                    category=""
-                    aspectRatio="video"
-                    className="w-full h-full"
-                  />
+                  {(() => {
+                    const ytMatch = img.url.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+                    if (ytMatch) {
+                      return (
+                        <div className="relative w-full h-full bg-black flex items-center justify-center">
+                          <img
+                            src={(img as { thumbnail?: string }).thumbnail || `https://img.youtube.com/vi/${ytMatch[1]}/hqdefault.jpg`}
+                            alt={img.caption}
+                            className="w-full h-full object-cover opacity-80"
+                          />
+                          <span className="absolute inset-0 flex items-center justify-center text-[10px] font-mono-tech font-bold text-[#00e5ff] bg-black/40">
+                            ▶ YOUTUBE
+                          </span>
+                        </div>
+                      );
+                    }
+                    const ttMatch = img.url.match(/tiktok\.com\/@[^/]+\/video\/(\d+)/);
+                    if (ttMatch) {
+                      return (
+                        <div className="relative w-full h-full bg-[#0d1117] flex items-center justify-center">
+                          <span className="text-[10px] font-mono-tech font-bold text-[#00e5ff]">
+                            ▶ TIKTOK
+                          </span>
+                        </div>
+                      );
+                    }
+                    if (img.url.toLowerCase().endsWith('.mp4')) {
+                      return (
+                        <div className="relative w-full h-full bg-black flex items-center justify-center">
+                          <video
+                            src={img.url}
+                            muted
+                            playsInline
+                            preload="metadata"
+                            className="w-full h-full object-cover opacity-80"
+                          />
+                          <span className="absolute inset-0 flex items-center justify-center text-[10px] font-mono-tech font-bold text-[#00e5ff] bg-black/40">
+                            ▶ VIDEO
+                          </span>
+                        </div>
+                      );
+                    }
+                    return (
+                      <ProjectImage
+                        src={img.url}
+                        alt={img.caption}
+                        title={project.title}
+                        category=""
+                        aspectRatio="video"
+                        className="w-full h-full"
+                      />
+                    );
+                  })()}
                 </button>
               ))}
             </div>
