@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import type { Project } from '../data/portfolioData';
-import { X, Cpu, CheckCircle2, Image as ImageIcon, Maximize2 } from 'lucide-react';
+import { X, Cpu, CheckCircle2, Maximize2 } from 'lucide-react';
 import { ProjectImage } from './ProjectImage';
 import { useLanguage } from '../context/LanguageContext';
 
