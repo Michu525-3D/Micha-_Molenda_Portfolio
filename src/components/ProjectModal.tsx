@@ -122,7 +122,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                     />
                   );
                 }
-                if (currentDisplayImage.url.toLowerCase().endsWith('.mp4')) {
+                if (/\.(mp4|mkv)$/i.test(currentDisplayImage.url)) {
                   const videoSrc = currentDisplayImage.url.startsWith('/')
                     ? `${import.meta.env.BASE_URL}${currentDisplayImage.url.replace(/^\//, '')}`
                     : currentDisplayImage.url;
@@ -219,7 +219,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                         </div>
                       );
                     }
-                    if (img.url.toLowerCase().endsWith('.mp4')) {
+                    if (/\.(mp4|mkv)$/i.test(img.url)) {
                       const thumbVideoSrc = img.url.startsWith('/')
                         ? `${import.meta.env.BASE_URL}${img.url.replace(/^\//, '')}`
                         : img.url;

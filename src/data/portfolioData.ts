@@ -81,7 +81,11 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
           { url: '/projects/biogenesis/video-2.mp4', caption: 'BioGenesis video showcase' },
           { url: '/projects/biogenesis/video-3.mp4', caption: 'BioGenesis video showcase #2' },
           { url: '/projects/biogenesis/gallery-2.jpg', caption: 'Biological environment layout & lighting passes' },
-          { url: '/projects/biogenesis/gallery-3.jpg', caption: 'Mechanical prop wireframe & texturing' }
+          { url: '/projects/biogenesis/gallery-3.jpg', caption: 'Mechanical prop wireframe & texturing' },
+          { url: '/projects/biogenesis/gallery-4.jpg', caption: 'Sci-fi facility interior & hard-surface tunnel' },
+          { url: '/projects/biogenesis/gallery-5.jpg', caption: 'Hard-surface sci-fi hatch & panel detail' },
+          { url: '/projects/biogenesis/video-4.mkv', caption: 'BioGenesis loop animation #1' },
+          { url: '/projects/biogenesis/video-5.mkv', caption: 'BioGenesis loop animation #2' }
         ]
       },
       featured: true
@@ -109,9 +113,14 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
       images: {
         hero: '/projects/undo-revolution/hero.jpg',
         gallery: [
-          { url: '/projects/undo-revolution/gallery-1.jpg', caption: 'Industrial complex modular set' },
-          { url: '/projects/undo-revolution/gallery-2.jpg', caption: 'Sci-fi machinery breakdown & UV packing' },
-          { url: '/projects/undo-revolution/gallery-3.jpg', caption: 'Real-time scene render inside game engine' }
+          { url: '/projects/undo-revolution/gallery-1.jpg', caption: 'In-game night scene' },
+          { url: '/projects/undo-revolution/gallery-2.jpg', caption: 'In-game level overview' },
+          { url: '/projects/undo-revolution/video-1.mp4', caption: 'Milestone 1 showcase #1' },
+          { url: '/projects/undo-revolution/video-2.mp4', caption: 'Milestone 1 showcase #2' },
+          { url: '/projects/undo-revolution/video-3.mp4', caption: 'Milestone 1 showcase #3' },
+          { url: '/projects/undo-revolution/video-4.mp4', caption: 'Milestone 1 showcase #4' },
+          { url: '/projects/undo-revolution/video-5.mp4', caption: 'Milestone 1 showcase #5' },
+          { url: '/projects/undo-revolution/video-6.mp4', caption: 'Milestone 1 showcase #6' }
         ]
       },
       featured: true
@@ -522,7 +531,11 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
           { url: '/projects/biogenesis/video-2.mp4', caption: 'Prezentacja wideo BioGenesis' },
           { url: '/projects/biogenesis/video-3.mp4', caption: 'Prezentacja wideo BioGenesis #2' },
           { url: '/projects/biogenesis/gallery-2.jpg', caption: 'Układ środowiska biologicznego i przebiegi oświetlenia' },
-          { url: '/projects/biogenesis/gallery-3.jpg', caption: 'Siatka wireframe i teksturowanie rekwizytu mechanicznego' }
+          { url: '/projects/biogenesis/gallery-3.jpg', caption: 'Siatka wireframe i teksturowanie rekwizytu mechanicznego' },
+          { url: '/projects/biogenesis/gallery-4.jpg', caption: 'Wnętrze kompleksu sci-fi i tunel hard-surface' },
+          { url: '/projects/biogenesis/gallery-5.jpg', caption: 'Detale włazu i paneli hard-surface sci-fi' },
+          { url: '/projects/biogenesis/video-4.mkv', caption: 'Zapętlona animacja BioGenesis #1' },
+          { url: '/projects/biogenesis/video-5.mkv', caption: 'Zapętlona animacja BioGenesis #2' }
         ]
       },
       featured: true
@@ -550,9 +563,14 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
       images: {
         hero: '/projects/undo-revolution/hero.jpg',
         gallery: [
-          { url: '/projects/undo-revolution/gallery-1.jpg', caption: 'Modularny zestaw kompleksu przemysłowego' },
-          { url: '/projects/undo-revolution/gallery-2.jpg', caption: 'Rozłożenie maszyn sci-fi i optymalizacja UV' },
-          { url: '/projects/undo-revolution/gallery-3.jpg', caption: 'Render sceny w czasie rzeczywistym w silniku gry' }
+          { url: '/projects/undo-revolution/gallery-1.jpg', caption: 'Scena nocna w grze' },
+          { url: '/projects/undo-revolution/gallery-2.jpg', caption: 'Widok poziomu w grze' },
+          { url: '/projects/undo-revolution/video-1.mp4', caption: 'Milestone 1 prezentacja #1' },
+          { url: '/projects/undo-revolution/video-2.mp4', caption: 'Milestone 1 prezentacja #2' },
+          { url: '/projects/undo-revolution/video-3.mp4', caption: 'Milestone 1 prezentacja #3' },
+          { url: '/projects/undo-revolution/video-4.mp4', caption: 'Milestone 1 prezentacja #4' },
+          { url: '/projects/undo-revolution/video-5.mp4', caption: 'Milestone 1 prezentacja #5' },
+          { url: '/projects/undo-revolution/video-6.mp4', caption: 'Milestone 1 prezentacja #6' }
         ]
       },
       featured: true
