@@ -77,6 +77,8 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
         hero: '/projects/biogenesis/hero.jpg',
         gallery: [
           { url: '/projects/biogenesis/gallery-1.jpg', caption: 'Hard surface structural elements & level mood' },
+          { url: '/projects/biogenesis/video-1.mp4', caption: 'BioGenesis logo animation' },
+          { url: '/projects/biogenesis/video-2.mp4', caption: 'BioGenesis video showcase' },
           { url: '/projects/biogenesis/gallery-2.jpg', caption: 'Biological environment layout & lighting passes' },
           { url: '/projects/biogenesis/gallery-3.jpg', caption: 'Mechanical prop wireframe & texturing' }
         ]
@@ -174,7 +176,16 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
         gallery: [
           { url: '/projects/rubens-games/gallery-1.jpg', caption: 'Key creature sculpt & high-res topology' },
           { url: '/projects/rubens-games/gallery-2.jpg', caption: 'Environment prop pack and in-game look' },
-          { url: '/projects/rubens-games/gallery-3.jpg', caption: 'Level composition and asset placement' }
+          { url: '/projects/rubens-games/gallery-3.jpg', caption: 'Level composition and asset placement' },
+          { url: '/projects/rubens-games/gallery-4.jpg', caption: 'Environment & prop asset #4' },
+          { url: '/projects/rubens-games/gallery-5.jpg', caption: 'Environment & prop asset #5' },
+          { url: '/projects/rubens-games/gallery-6.jpg', caption: 'Environment & prop asset #6' },
+          { url: '/projects/rubens-games/gallery-7.jpg', caption: 'Environment & prop asset #7' },
+          { url: '/projects/rubens-games/gallery-8.jpg', caption: 'Environment & prop asset #8' },
+          { url: '/projects/rubens-games/gallery-9.jpg', caption: 'Environment & prop asset #9' },
+          { url: '/projects/rubens-games/gallery-10.jpg', caption: 'Environment & prop asset #10' },
+          { url: '/projects/rubens-games/gallery-11.jpg', caption: 'Environment & prop asset #11' },
+          { url: '/projects/rubens-games/gallery-12.jpg', caption: 'Environment & prop asset #12' }
         ]
       },
       featured: false
@@ -272,6 +283,69 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
           { url: 'https://www.tiktok.com/@energydronepl/video/7600905654504541462?is_from_webapp=1&sender_device=pc&web_id=7688805638134122006', caption: 'TikTok #2' },
           { url: 'https://www.tiktok.com/@energydronepl/video/7576282655348559126?is_from_webapp=1&sender_device=pc&web_id=7688805638134122006', caption: 'TikTok #3' },
           { url: 'https://drive.google.com/file/d/19QJ5K2gtOu43zqOZP1HrAUeDmZOcBJOr/view?usp=sharing', caption: 'Cinematic #4 (Google Drive)' }
+        ]
+      },
+      featured: false
+    },
+    {
+      id: 'fan-project-of-venom',
+      title: 'FAN PROJECT OF VENOM',
+      subtitle: 'High-Detail Character Sculpting, Retopology & PBR Texturing',
+      category: 'Character Art / 3D Modeling',
+      badge: 'Fan Project',
+      roles: ['Character Artist', '3D Modeler'],
+      clientOrContext: 'Personal Fan Project',
+      summary: 'Full 3D character creation of Venom: organic sculpting in ZBrush, clean retopology, PBR texturing in Substance 3D Painter, and rendering in Blender / Unreal Engine.',
+      description: [
+        'Personal fan project showcasing high-detail organic character sculpting, anatomical proportions, clean quad retopology, and realistic symbiote PBR material work.'
+      ],
+      responsibilities: [
+        'High-poly organic sculpting in ZBrush',
+        'Clean quad retopology and UV unwrapping',
+        'PBR texturing in Substance 3D Painter',
+        'Lighting and turnaround rendering in Blender / Unreal Engine'
+      ],
+      tools: ['ZBrush', 'Substance 3D Painter', 'Blender', 'Unreal Engine'],
+      images: {
+        hero: '/projects/fan-project-of-venom/hero.jpg',
+        gallery: [
+          { url: '/projects/fan-project-of-venom/gallery-1.jpg', caption: 'Full body 3/4 render' },
+          { url: '/projects/fan-project-of-venom/gallery-2.jpg', caption: 'Full body front render' },
+          { url: '/projects/fan-project-of-venom/gallery-3.jpg', caption: 'Front wireframe topology' },
+          { url: '/projects/fan-project-of-venom/gallery-4.jpg', caption: 'Upper body front detail render' },
+          { url: '/projects/fan-project-of-venom/gallery-5.jpg', caption: 'Turnaround wireframe topology' },
+          { url: '/projects/fan-project-of-venom/gallery-6.jpg', caption: 'Back detail render' }
+        ]
+      },
+      featured: false
+    },
+    {
+      id: 'salaveidari-hrafngar',
+      title: 'SÁLAVEIÐARI — HRAFNGAR',
+      subtitle: 'The Messenger of Hel and Odin — Character Concept & 3D Model',
+      category: 'Character Art / Student Project',
+      badge: 'Student Project',
+      roles: ['Character Artist', 'Concept Artist'],
+      clientOrContext: 'Student Project (CDV)',
+      summary: 'Original Norse-inspired character concept, moodboard, high-poly ZBrush sculpt, clean retopology, and key art render.',
+      description: [
+        'Student character art project featuring Sálaveiðari Hrafngar — from initial 2D concept, moodboard, and backstory to high-poly sculpting in ZBrush, retopology in Blender, and final atmospheric render.'
+      ],
+      responsibilities: [
+        '2D concept art, moodboard, and character backstory',
+        'High-poly sculpting in ZBrush',
+        'Clean game-ready retopology in Blender',
+        'Atmospheric key art rendering'
+      ],
+      tools: ['ZBrush', 'Blender', 'Substance 3D Painter', 'Photoshop'],
+      images: {
+        hero: '/projects/salaveidari-hrafngar/hero.jpg',
+        gallery: [
+          { url: '/projects/salaveidari-hrafngar/gallery-1.jpg', caption: 'Moodboard & reference sheet' },
+          { url: '/projects/salaveidari-hrafngar/gallery-2.jpg', caption: 'Moodboard & backstory' },
+          { url: '/projects/salaveidari-hrafngar/gallery-3.jpg', caption: 'Character concept & description' },
+          { url: '/projects/salaveidari-hrafngar/gallery-4.jpg', caption: 'High-poly clay turnaround' },
+          { url: '/projects/salaveidari-hrafngar/gallery-5.jpg', caption: 'Wireframe topology turnaround' }
         ]
       },
       featured: false
@@ -437,6 +511,8 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
         hero: '/projects/biogenesis/hero.jpg',
         gallery: [
           { url: '/projects/biogenesis/gallery-1.jpg', caption: 'Elementy konstrukcyjne hard-surface i klimat poziomu' },
+          { url: '/projects/biogenesis/video-1.mp4', caption: 'Animacja logo BioGenesis' },
+          { url: '/projects/biogenesis/video-2.mp4', caption: 'Prezentacja wideo BioGenesis' },
           { url: '/projects/biogenesis/gallery-2.jpg', caption: 'Układ środowiska biologicznego i przebiegi oświetlenia' },
           { url: '/projects/biogenesis/gallery-3.jpg', caption: 'Siatka wireframe i teksturowanie rekwizytu mechanicznego' }
         ]
@@ -534,7 +610,16 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
         gallery: [
           { url: '/projects/rubens-games/gallery-1.jpg', caption: 'Główny rzeźb stworzenia i siatka o wysokiej gęstości' },
           { url: '/projects/rubens-games/gallery-2.jpg', caption: 'Zestaw rekwizytów otoczenia w grze' },
-          { url: '/projects/rubens-games/gallery-3.jpg', caption: 'Kompozycja poziomu i rozmieszczenie elementów' }
+          { url: '/projects/rubens-games/gallery-3.jpg', caption: 'Kompozycja poziomu i rozmieszczenie elementów' },
+          { url: '/projects/rubens-games/gallery-4.jpg', caption: 'Asset środowiskowy / prop #4' },
+          { url: '/projects/rubens-games/gallery-5.jpg', caption: 'Asset środowiskowy / prop #5' },
+          { url: '/projects/rubens-games/gallery-6.jpg', caption: 'Asset środowiskowy / prop #6' },
+          { url: '/projects/rubens-games/gallery-7.jpg', caption: 'Asset środowiskowy / prop #7' },
+          { url: '/projects/rubens-games/gallery-8.jpg', caption: 'Asset środowiskowy / prop #8' },
+          { url: '/projects/rubens-games/gallery-9.jpg', caption: 'Asset środowiskowy / prop #9' },
+          { url: '/projects/rubens-games/gallery-10.jpg', caption: 'Asset środowiskowy / prop #10' },
+          { url: '/projects/rubens-games/gallery-11.jpg', caption: 'Asset środowiskowy / prop #11' },
+          { url: '/projects/rubens-games/gallery-12.jpg', caption: 'Asset środowiskowy / prop #12' }
         ]
       },
       featured: false
@@ -629,6 +714,69 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
           { url: 'https://www.tiktok.com/@energydronepl/video/7600905654504541462?is_from_webapp=1&sender_device=pc&web_id=7688805638134122006', caption: 'TikTok #2' },
           { url: 'https://www.tiktok.com/@energydronepl/video/7576282655348559126?is_from_webapp=1&sender_device=pc&web_id=7688805638134122006', caption: 'TikTok #3' },
           { url: 'https://drive.google.com/file/d/19QJ5K2gtOu43zqOZP1HrAUeDmZOcBJOr/view?usp=sharing', caption: 'Cinematic #4 (Google Drive)' }
+        ]
+      },
+      featured: false
+    },
+    {
+      id: 'fan-project-of-venom',
+      title: 'FAN PROJECT OF VENOM',
+      subtitle: 'High-Detail Character Sculpting, Retopology & PBR Texturing',
+      category: 'Character Art / 3D Modeling',
+      badge: 'Fan Project',
+      roles: ['Character Artist', '3D Modeler'],
+      clientOrContext: 'Personal Fan Project',
+      summary: 'Full 3D character creation of Venom: organic sculpting in ZBrush, clean retopology, PBR texturing in Substance 3D Painter, and rendering in Blender / Unreal Engine.',
+      description: [
+        'Personal fan project showcasing high-detail organic character sculpting, anatomical proportions, clean quad retopology, and realistic symbiote PBR material work.'
+      ],
+      responsibilities: [
+        'High-poly organic sculpting in ZBrush',
+        'Clean quad retopology and UV unwrapping',
+        'PBR texturing in Substance 3D Painter',
+        'Lighting and turnaround rendering in Blender / Unreal Engine'
+      ],
+      tools: ['ZBrush', 'Substance 3D Painter', 'Blender', 'Unreal Engine'],
+      images: {
+        hero: '/projects/fan-project-of-venom/hero.jpg',
+        gallery: [
+          { url: '/projects/fan-project-of-venom/gallery-1.jpg', caption: 'Full body 3/4 render' },
+          { url: '/projects/fan-project-of-venom/gallery-2.jpg', caption: 'Full body front render' },
+          { url: '/projects/fan-project-of-venom/gallery-3.jpg', caption: 'Front wireframe topology' },
+          { url: '/projects/fan-project-of-venom/gallery-4.jpg', caption: 'Upper body front detail render' },
+          { url: '/projects/fan-project-of-venom/gallery-5.jpg', caption: 'Turnaround wireframe topology' },
+          { url: '/projects/fan-project-of-venom/gallery-6.jpg', caption: 'Back detail render' }
+        ]
+      },
+      featured: false
+    },
+    {
+      id: 'salaveidari-hrafngar',
+      title: 'SÁLAVEIÐARI — HRAFNGAR',
+      subtitle: 'The Messenger of Hel and Odin — Character Concept & 3D Model',
+      category: 'Character Art / Student Project',
+      badge: 'Student Project',
+      roles: ['Character Artist', 'Concept Artist'],
+      clientOrContext: 'Student Project (CDV)',
+      summary: 'Original Norse-inspired character concept, moodboard, high-poly ZBrush sculpt, clean retopology, and key art render.',
+      description: [
+        'Student character art project featuring Sálaveiðari Hrafngar — from initial 2D concept, moodboard, and backstory to high-poly sculpting in ZBrush, retopology in Blender, and final atmospheric render.'
+      ],
+      responsibilities: [
+        '2D concept art, moodboard, and character backstory',
+        'High-poly sculpting in ZBrush',
+        'Clean game-ready retopology in Blender',
+        'Atmospheric key art rendering'
+      ],
+      tools: ['ZBrush', 'Blender', 'Substance 3D Painter', 'Photoshop'],
+      images: {
+        hero: '/projects/salaveidari-hrafngar/hero.jpg',
+        gallery: [
+          { url: '/projects/salaveidari-hrafngar/gallery-1.jpg', caption: 'Moodboard & reference sheet' },
+          { url: '/projects/salaveidari-hrafngar/gallery-2.jpg', caption: 'Moodboard & backstory' },
+          { url: '/projects/salaveidari-hrafngar/gallery-3.jpg', caption: 'Character concept & description' },
+          { url: '/projects/salaveidari-hrafngar/gallery-4.jpg', caption: 'High-poly clay turnaround' },
+          { url: '/projects/salaveidari-hrafngar/gallery-5.jpg', caption: 'Wireframe topology turnaround' }
         ]
       },
       featured: false
