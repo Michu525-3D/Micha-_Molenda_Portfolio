@@ -8,6 +8,7 @@ import { Skills } from './components/Skills';
 import { Community } from './components/Community';
 import { Contact } from './components/Contact';
 import { CVView } from './components/CVView';
+import { InteractiveGrid } from './components/InteractiveGrid';
 import { LanguageProvider } from './context/LanguageContext';
 
 export const App: React.FC = () => {
@@ -42,6 +43,7 @@ export const App: React.FC = () => {
   return (
     <LanguageProvider>
       <div className="min-h-screen bg-[#08080a] text-[#e2e8f0] relative selection:bg-[#00e5ff]/30 selection:text-white">
+        <InteractiveGrid />
         {/* Navigation */}
         <Navbar onOpenCV={openCV} isCVOpen={currentView === 'cv'} />
 
