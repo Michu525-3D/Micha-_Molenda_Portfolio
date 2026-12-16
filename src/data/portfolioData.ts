@@ -16,6 +16,7 @@ export interface Project {
     gallery: {
       url: string;
       caption: string;
+      thumbnail?: string;
     }[];
   };
   featured: boolean;
