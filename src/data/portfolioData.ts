@@ -188,17 +188,52 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
       tools: ['Unreal Engine', '3D Modeling Suite', 'Substance 3D Painter'],
       images: {
         hero: '/projects/undo-revolution/hero.jpg',
-        gallery: [
-          { url: '/projects/undo-revolution/gallery-1.jpg', caption: 'In-game night scene' },
-          { url: '/projects/undo-revolution/gallery-2.jpg', caption: 'In-game level overview' },
-          { url: '/projects/undo-revolution/video-1.mp4', caption: 'Milestone 1 showcase #1' },
-          { url: '/projects/undo-revolution/video-2.mp4', caption: 'Milestone 1 showcase #2' },
-          { url: '/projects/undo-revolution/video-3.mp4', caption: 'Milestone 1 showcase #3' },
-          { url: '/projects/undo-revolution/video-4.mp4', caption: 'Milestone 1 showcase #4' },
-          { url: '/projects/undo-revolution/video-5.mp4', caption: 'Milestone 1 showcase #5' },
-          { url: '/projects/undo-revolution/video-6.mp4', caption: 'Milestone 1 showcase #6' }
-        ]
+        gallery: []
       },
+      environmentShowcase: [
+        {
+          url: '/projects/undo-revolution/gallery-1.jpg',
+          title: 'In-game Night Scene',
+          description: 'Nighttime environment lighting and level art.'
+        },
+        {
+          url: '/projects/undo-revolution/gallery-2.jpg',
+          title: 'In-game Level Overview',
+          description: 'Modular architectural elements and level dressing.'
+        }
+      ],
+      characterAnimations: [
+        {
+          url: '/projects/undo-revolution/video-1.mp4',
+          title: 'Milestone 1 Showcase #1',
+          description: 'In-engine gameplay & environment milestone showcase.'
+        },
+        {
+          url: '/projects/undo-revolution/video-2.mp4',
+          title: 'Milestone 1 Showcase #2',
+          description: 'In-engine gameplay & environment milestone showcase.'
+        },
+        {
+          url: '/projects/undo-revolution/video-3.mp4',
+          title: 'Milestone 1 Showcase #3',
+          description: 'In-engine gameplay & environment milestone showcase.'
+        },
+        {
+          url: '/projects/undo-revolution/video-4.mp4',
+          title: 'Milestone 1 Showcase #4',
+          description: 'In-engine gameplay & environment milestone showcase.'
+        },
+        {
+          url: '/projects/undo-revolution/video-5.mp4',
+          title: 'Milestone 1 Showcase #5',
+          description: 'In-engine gameplay & environment milestone showcase.'
+        },
+        {
+          url: '/projects/undo-revolution/video-6.mp4',
+          title: 'Milestone 1 Showcase #6',
+          description: 'In-engine gameplay & environment milestone showcase.'
+        }
+      ],
       featured: true
     },
     {
@@ -718,17 +753,52 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
       tools: ['Unreal Engine', 'Pakiet do Modelowania 3D', 'Substance 3D Painter'],
       images: {
         hero: '/projects/undo-revolution/hero.jpg',
-        gallery: [
-          { url: '/projects/undo-revolution/gallery-1.jpg', caption: 'Scena nocna w grze' },
-          { url: '/projects/undo-revolution/gallery-2.jpg', caption: 'Widok poziomu w grze' },
-          { url: '/projects/undo-revolution/video-1.mp4', caption: 'Milestone 1 prezentacja #1' },
-          { url: '/projects/undo-revolution/video-2.mp4', caption: 'Milestone 1 prezentacja #2' },
-          { url: '/projects/undo-revolution/video-3.mp4', caption: 'Milestone 1 prezentacja #3' },
-          { url: '/projects/undo-revolution/video-4.mp4', caption: 'Milestone 1 prezentacja #4' },
-          { url: '/projects/undo-revolution/video-5.mp4', caption: 'Milestone 1 prezentacja #5' },
-          { url: '/projects/undo-revolution/video-6.mp4', caption: 'Milestone 1 prezentacja #6' }
-        ]
+        gallery: []
       },
+      environmentShowcase: [
+        {
+          url: '/projects/undo-revolution/gallery-1.jpg',
+          title: 'Scena nocna w grze',
+          description: 'Oświetlenie nocne i level art.'
+        },
+        {
+          url: '/projects/undo-revolution/gallery-2.jpg',
+          title: 'Widok poziomu w grze',
+          description: 'Modularne elementy architektury i dressing poziomów.'
+        }
+      ],
+      characterAnimations: [
+        {
+          url: '/projects/undo-revolution/video-1.mp4',
+          title: 'Milestone 1 prezentacja #1',
+          description: 'Prezentacja postępów prac w silniku gry.'
+        },
+        {
+          url: '/projects/undo-revolution/video-2.mp4',
+          title: 'Milestone 1 prezentacja #2',
+          description: 'Prezentacja postępów prac w silniku gry.'
+        },
+        {
+          url: '/projects/undo-revolution/video-3.mp4',
+          title: 'Milestone 1 prezentacja #3',
+          description: 'Prezentacja postępów prac w silniku gry.'
+        },
+        {
+          url: '/projects/undo-revolution/video-4.mp4',
+          title: 'Milestone 1 prezentacja #4',
+          description: 'Prezentacja postępów prac w silniku gry.'
+        },
+        {
+          url: '/projects/undo-revolution/video-5.mp4',
+          title: 'Milestone 1 prezentacja #5',
+          description: 'Prezentacja postępów prac w silniku gry.'
+        },
+        {
+          url: '/projects/undo-revolution/video-6.mp4',
+          title: 'Milestone 1 prezentacja #6',
+          description: 'Prezentacja postępów prac w silniku gry.'
+        }
+      ],
       featured: true
     },
     {
