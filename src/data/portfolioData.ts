@@ -20,6 +20,7 @@ export interface Project {
     }[];
   };
   models3d?: { name: string; url: string }[];
+  characterAnimations?: { url: string; title: string; description: string }[];
   featured: boolean;
 }
 
@@ -82,14 +83,24 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
           { url: '/projects/biogenesis/video-1.mp4', caption: 'BioGenesis logo animation' },
           { url: '/projects/biogenesis/video-2.mp4', caption: 'BioGenesis video showcase' },
           { url: '/projects/biogenesis/video-3.mp4', caption: 'BioGenesis video showcase #2' },
-          { url: '/projects/biogenesis/gallery-2.jpg', caption: 'Biological environment layout & lighting passes' },
-          { url: '/projects/biogenesis/gallery-3.jpg', caption: 'Mechanical prop wireframe & texturing' },
+          { url: '/projects/biogenesis/gallery-2.jpg', caption: 'Biological environment layout & lighting passes — all environment models modeled by me' },
+          { url: '/projects/biogenesis/gallery-3.jpg', caption: 'Mechanical prop wireframe & texturing — all environment models modeled by me' },
           { url: '/projects/biogenesis/gallery-4.jpg', caption: 'Sci-fi facility interior & hard-surface tunnel' },
-          { url: '/projects/biogenesis/gallery-5.jpg', caption: 'Hard-surface sci-fi hatch & panel detail' },
-          { url: '/projects/biogenesis/video-4.mkv', caption: 'BioGenesis loop animation #1' },
-          { url: '/projects/biogenesis/video-5.mkv', caption: 'BioGenesis loop animation #2' }
+          { url: '/projects/biogenesis/gallery-5.jpg', caption: 'Hard-surface sci-fi hatch & panel detail — all environment models modeled by me' }
         ]
       },
+      characterAnimations: [
+        {
+          url: '/projects/biogenesis/video-4.mkv',
+          title: 'Main Character Animation #1',
+          description: 'Idle / movement loop animation for the main character, created by me in 3D.'
+        },
+        {
+          url: '/projects/biogenesis/video-5.mkv',
+          title: 'Main Character Animation #2',
+          description: 'Additional character action / loop animation for the main protagonist, created by me.'
+        }
+      ],
       models3d: [
         { name: 'Chest 1', url: '/projects/biogenesis/models/Chest_1.fbx' },
         { name: 'Chest 2', url: '/projects/biogenesis/models/Chest_2.fbx' },
@@ -553,14 +564,24 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
           { url: '/projects/biogenesis/video-1.mp4', caption: 'Animacja logo BioGenesis' },
           { url: '/projects/biogenesis/video-2.mp4', caption: 'Prezentacja wideo BioGenesis' },
           { url: '/projects/biogenesis/video-3.mp4', caption: 'Prezentacja wideo BioGenesis #2' },
-          { url: '/projects/biogenesis/gallery-2.jpg', caption: 'Układ środowiska biologicznego i przebiegi oświetlenia' },
-          { url: '/projects/biogenesis/gallery-3.jpg', caption: 'Siatka wireframe i teksturowanie rekwizytu mechanicznego' },
+          { url: '/projects/biogenesis/gallery-2.jpg', caption: 'Układ środowiska biologicznego i przebiegi oświetlenia — wszystkie modele z environmentu modelowane przeze mnie' },
+          { url: '/projects/biogenesis/gallery-3.jpg', caption: 'Siatka wireframe i teksturowanie rekwizytu mechanicznego — wszystkie modele z environmentu modelowane przeze mnie' },
           { url: '/projects/biogenesis/gallery-4.jpg', caption: 'Wnętrze kompleksu sci-fi i tunel hard-surface' },
-          { url: '/projects/biogenesis/gallery-5.jpg', caption: 'Detale włazu i paneli hard-surface sci-fi' },
-          { url: '/projects/biogenesis/video-4.mkv', caption: 'Zapętlona animacja BioGenesis #1' },
-          { url: '/projects/biogenesis/video-5.mkv', caption: 'Zapętlona animacja BioGenesis #2' }
+          { url: '/projects/biogenesis/gallery-5.jpg', caption: 'Detale włazu i paneli hard-surface sci-fi — wszystkie modele z environmentu modelowane przeze mnie' }
         ]
       },
+      characterAnimations: [
+        {
+          url: '/projects/biogenesis/video-4.mkv',
+          title: 'Animacja głównej postaci #1',
+          description: 'Tworzyłem animacje głównej postaci do gry BioGenesis – prezentacja pętli animacji.'
+        },
+        {
+          url: '/projects/biogenesis/video-5.mkv',
+          title: 'Animacja głównej postaci #2',
+          description: 'Tworzyłem animacje głównej postaci do gry BioGenesis – kolejna sekwencja animacji.'
+        }
+      ],
       models3d: [
         { name: 'Chest 1', url: '/projects/biogenesis/models/Chest_1.fbx' },
         { name: 'Chest 2', url: '/projects/biogenesis/models/Chest_2.fbx' },
