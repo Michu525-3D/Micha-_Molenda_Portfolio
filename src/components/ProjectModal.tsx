@@ -13,6 +13,7 @@ interface ProjectModalProps {
 export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) => {
   const [activeImageIndex, setActiveImageIndex] = useState<number>(0);
   const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
+  const [lightboxImage, setLightboxImage] = useState<{ src: string; title: string; description: string } | null>(null);
   const { t, language } = useLanguage();
 
   useEffect(() => {
@@ -308,13 +309,22 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                   return (
                     <div
                       key={idx}
-                      className="rounded-lg overflow-hidden border border-white/10 bg-[#0a0c10] flex flex-col"
+                      className="rounded-lg overflow-hidden border border-white/10 bg-[#0a0c10] flex flex-col group"
                     >
-                      <img
-                        src={resolvedSrc}
-                        alt={item.title}
-                        className="w-full aspect-video bg-black object-cover"
-                      />
+                      <button
+                        type="button"
+                        onClick={() => setLightboxImage({ src: resolvedSrc, title: item.title, description: item.description })}
+                        className="relative w-full aspect-video bg-black overflow-hidden cursor-zoom-in"
+                      >
+                        <img
+                          src={resolvedSrc}
+                          alt={item.title}
+                          className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                        />
+                        <span className="absolute top-2 right-2 p-1.5 rounded bg-black/60 border border-white/10 text-white opacity-0 group-hover:opacity-100 transition-opacity">
+                          <Maximize2 className="w-3.5 h-3.5" />
+                        </span>
+                      </button>
                       <div className="p-4 space-y-1">
                         <h4 className="text-sm font-semibold text-white">{item.title}</h4>
                         <p className="text-xs text-slate-400 leading-relaxed">{item.description}</p>
@@ -453,6 +463,30 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
             className="max-w-full max-h-full object-contain rounded-lg"
             onClick={(e) => e.stopPropagation()}
           />
+        </div>
+      )}
+      {lightboxImage && (
+        <div
+          className="fixed inset-0 z-[100] bg-black/90 backdrop-blur-sm flex flex-col items-center justify-center p-4 sm:p-8"
+          onClick={() => setLightboxImage(null)}
+        >
+          <button
+            type="button"
+            onClick={() => setLightboxImage(null)}
+            className="absolute top-4 right-4 p-2 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors cursor-pointer"
+          >
+            <X className="w-6 h-6" />
+          </button>
+          <img
+            src={lightboxImage.src}
+            alt={lightboxImage.title}
+            className="max-w-full max-h-[82vh] object-contain rounded-lg border border-white/10"
+            onClick={(e) => e.stopPropagation()}
+          />
+          <div className="mt-4 text-center max-w-2xl" onClick={(e) => e.stopPropagation()}>
+            <h4 className="text-base font-semibold text-white">{lightboxImage.title}</h4>
+            <p className="text-sm text-slate-400 mt-1">{lightboxImage.description}</p>
+          </div>
         </div>
       )}
     </div>
