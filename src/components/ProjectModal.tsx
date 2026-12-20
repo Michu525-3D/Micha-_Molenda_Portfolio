@@ -295,6 +295,37 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
             </div>
           )}
 
+          {project.environmentShowcase && project.environmentShowcase.length > 0 && (
+            <div className="pt-4 border-t border-white/10 space-y-4">
+              <h3 className="text-xs font-mono-tech uppercase tracking-widest text-[#00e5ff] font-semibold">
+                {language === 'pl' ? 'Modele Environmentu 3D' : '3D Environment Models'}
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                {project.environmentShowcase.map((item, idx) => {
+                  const resolvedSrc = item.url.startsWith('/')
+                    ? `${import.meta.env.BASE_URL}${item.url.replace(/^\//, '')}`
+                    : item.url;
+                  return (
+                    <div
+                      key={idx}
+                      className="rounded-lg overflow-hidden border border-white/10 bg-[#0a0c10] flex flex-col"
+                    >
+                      <img
+                        src={resolvedSrc}
+                        alt={item.title}
+                        className="w-full aspect-video bg-black object-cover"
+                      />
+                      <div className="p-4 space-y-1">
+                        <h4 className="text-sm font-semibold text-white">{item.title}</h4>
+                        <p className="text-xs text-slate-400 leading-relaxed">{item.description}</p>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
           {/* Project Details Grid */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-4 border-t border-white/10">
             

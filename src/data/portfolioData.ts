@@ -21,6 +21,7 @@ export interface Project {
   };
   models3d?: { name: string; url: string }[];
   characterAnimations?: { url: string; title: string; description: string }[];
+  environmentShowcase?: { url: string; title: string; description: string }[];
   featured: boolean;
 }
 
@@ -73,6 +74,7 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
         'Lead 3D animation pipelines for biological & mechanical assets',
         'Lead level design and spatial composition for gameplay clarity',
         '3D graphics, level art, and environment art',
+        'Environment modeling (mostly using trim sheets)',
         'Asset optimization and LOD setups for real-time performance'
       ],
       tools: ['Unreal Engine', 'Blender / Maya', 'Substance 3D Painter', 'ZBrush'],
@@ -83,12 +85,26 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
           { url: '/projects/biogenesis/video-1.mp4', caption: 'BioGenesis logo animation' },
           { url: '/projects/biogenesis/video-2.mp4', caption: 'BioGenesis video showcase' },
           { url: '/projects/biogenesis/video-3.mp4', caption: 'BioGenesis video showcase #2' },
-          { url: '/projects/biogenesis/gallery-2.jpg', caption: 'Biological environment layout & lighting passes — all environment models modeled by me' },
-          { url: '/projects/biogenesis/gallery-3.jpg', caption: 'Mechanical prop wireframe & texturing — all environment models modeled by me' },
-          { url: '/projects/biogenesis/gallery-4.jpg', caption: 'Sci-fi facility interior & hard-surface tunnel' },
-          { url: '/projects/biogenesis/gallery-5.jpg', caption: 'Hard-surface sci-fi hatch & panel detail — all environment models modeled by me' }
+          { url: '/projects/biogenesis/gallery-4.jpg', caption: 'Sci-fi facility interior & hard-surface tunnel' }
         ]
       },
+      environmentShowcase: [
+        {
+          url: '/projects/biogenesis/gallery-2.jpg',
+          title: 'Biological Environment Layout & Lighting',
+          description: 'All environment models modeled by me (mostly using trim sheets).'
+        },
+        {
+          url: '/projects/biogenesis/gallery-3.jpg',
+          title: 'Mechanical Prop Wireframe & Texturing',
+          description: 'All environment models modeled by me (mostly using trim sheets).'
+        },
+        {
+          url: '/projects/biogenesis/gallery-5.jpg',
+          title: 'Hard-Surface Sci-Fi Hatch & Panel Detail',
+          description: 'All environment models modeled by me (mostly using trim sheets).'
+        }
+      ],
       characterAnimations: [
         {
           url: '/projects/biogenesis/video-4.mkv',
@@ -554,6 +570,7 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
         'Projektowanie i wdrożenie pipeline animacji 3D dla assetów mechanicznych i biologicznych',
         'Level design i kompozycja przestrzenna pod kątem czytelności rozgrywki',
         'Grafika 3D, level art oraz environment art',
+        'Modelowanie environmentu (większość modeli na trim sheetach)',
         'Optymalizacja siatek 3D i konfiguracja poziomów detali (LOD) pod kątem wydajności real-time'
       ],
       tools: ['Unreal Engine', 'Blender / Maya', 'Substance 3D Painter', 'ZBrush'],
@@ -564,12 +581,26 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
           { url: '/projects/biogenesis/video-1.mp4', caption: 'Animacja logo BioGenesis' },
           { url: '/projects/biogenesis/video-2.mp4', caption: 'Prezentacja wideo BioGenesis' },
           { url: '/projects/biogenesis/video-3.mp4', caption: 'Prezentacja wideo BioGenesis #2' },
-          { url: '/projects/biogenesis/gallery-2.jpg', caption: 'Układ środowiska biologicznego i przebiegi oświetlenia — wszystkie modele z environmentu modelowane przeze mnie' },
-          { url: '/projects/biogenesis/gallery-3.jpg', caption: 'Siatka wireframe i teksturowanie rekwizytu mechanicznego — wszystkie modele z environmentu modelowane przeze mnie' },
-          { url: '/projects/biogenesis/gallery-4.jpg', caption: 'Wnętrze kompleksu sci-fi i tunel hard-surface' },
-          { url: '/projects/biogenesis/gallery-5.jpg', caption: 'Detale włazu i paneli hard-surface sci-fi — wszystkie modele z environmentu modelowane przeze mnie' }
+          { url: '/projects/biogenesis/gallery-4.jpg', caption: 'Wnętrze kompleksu sci-fi i tunel hard-surface' }
         ]
       },
+      environmentShowcase: [
+        {
+          url: '/projects/biogenesis/gallery-2.jpg',
+          title: 'Układ środowiska biologicznego i oświetlenie',
+          description: 'Wszystkie modele z environmentu modelowane przeze mnie (większość na trim sheetach).'
+        },
+        {
+          url: '/projects/biogenesis/gallery-3.jpg',
+          title: 'Siatka wireframe i teksturowanie rekwizytu',
+          description: 'Wszystkie modele z environmentu modelowane przeze mnie (większość na trim sheetach).'
+        },
+        {
+          url: '/projects/biogenesis/gallery-5.jpg',
+          title: 'Detale włazu i paneli hard-surface sci-fi',
+          description: 'Wszystkie modele z environmentu modelowane przeze mnie (większość na trim sheetach).'
+        }
+      ],
       characterAnimations: [
         {
           url: '/projects/biogenesis/video-4.mkv',
