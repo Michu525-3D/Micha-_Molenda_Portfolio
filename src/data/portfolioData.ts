@@ -200,38 +200,36 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
           url: '/projects/undo-revolution/gallery-2.jpg',
           title: 'In-game Level Overview',
           description: 'Modular architectural elements and level dressing.'
-        }
-      ],
-      characterAnimations: [
+        },
         {
           url: '/projects/undo-revolution/video-1.mp4',
-          title: 'Milestone 1 Showcase #1',
-          description: 'In-engine gameplay & environment milestone showcase.'
+          title: 'Industrial Building with Chimneys',
+          description: '3D environment model of a wooden industrial building with chimneys — modeled by me.'
         },
         {
           url: '/projects/undo-revolution/video-2.mp4',
-          title: 'Milestone 1 Showcase #2',
-          description: 'In-engine gameplay & environment milestone showcase.'
+          title: 'Wooden Cabin with Porch',
+          description: '3D environment model of a wooden cabin with porch and chimney — modeled by me.'
         },
         {
           url: '/projects/undo-revolution/video-3.mp4',
-          title: 'Milestone 1 Showcase #3',
-          description: 'In-engine gameplay & environment milestone showcase.'
+          title: 'Wooden Watchtower',
+          description: '3D environment model of a wooden watchtower — modeled by me.'
         },
         {
           url: '/projects/undo-revolution/video-4.mp4',
-          title: 'Milestone 1 Showcase #4',
-          description: 'In-engine gameplay & environment milestone showcase.'
+          title: 'Barbed Wire Fence',
+          description: '3D environment model of a modular fence with barbed wire — modeled by me.'
         },
         {
           url: '/projects/undo-revolution/video-5.mp4',
-          title: 'Milestone 1 Showcase #5',
-          description: 'In-engine gameplay & environment milestone showcase.'
+          title: 'Wooden Gate with Barbed Wire',
+          description: '3D environment model of a wooden gate with barbed wire — modeled by me.'
         },
         {
           url: '/projects/undo-revolution/video-6.mp4',
-          title: 'Milestone 1 Showcase #6',
-          description: 'In-engine gameplay & environment milestone showcase.'
+          title: 'Barbed Wire Fence Post',
+          description: '3D environment model of a modular fence post for barbed wire — modeled by me.'
         }
       ],
       featured: true
@@ -765,38 +763,36 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
           url: '/projects/undo-revolution/gallery-2.jpg',
           title: 'Widok poziomu w grze',
           description: 'Modularne elementy architektury i dressing poziomów.'
-        }
-      ],
-      characterAnimations: [
+        },
         {
           url: '/projects/undo-revolution/video-1.mp4',
-          title: 'Milestone 1 prezentacja #1',
-          description: 'Prezentacja postępów prac w silniku gry.'
+          title: 'Budynek przemysłowy z kominami',
+          description: 'Model 3D drewnianego budynku przemysłowego z kominami — modelowany przeze mnie.'
         },
         {
           url: '/projects/undo-revolution/video-2.mp4',
-          title: 'Milestone 1 prezentacja #2',
-          description: 'Prezentacja postępów prac w silniku gry.'
+          title: 'Drewniana chata z gankiem',
+          description: 'Model 3D drewnianej chaty z gankiem i kominem — modelowany przeze mnie.'
         },
         {
           url: '/projects/undo-revolution/video-3.mp4',
-          title: 'Milestone 1 prezentacja #3',
-          description: 'Prezentacja postępów prac w silniku gry.'
+          title: 'Drewniana wieża strażnicza',
+          description: 'Model 3D drewnianej wieży strażniczej — modelowany przeze mnie.'
         },
         {
           url: '/projects/undo-revolution/video-4.mp4',
-          title: 'Milestone 1 prezentacja #4',
-          description: 'Prezentacja postępów prac w silniku gry.'
+          title: 'Ogrodzenie z drutem kolczastym',
+          description: 'Model 3D modułowego ogrodzenia z drutem kolczastym — modelowany przeze mnie.'
         },
         {
           url: '/projects/undo-revolution/video-5.mp4',
-          title: 'Milestone 1 prezentacja #5',
-          description: 'Prezentacja postępów prac w silniku gry.'
+          title: 'Drewniana brama z drutem kolczastym',
+          description: 'Model 3D drewnianej bramy z drutem kolczastym — modelowany przeze mnie.'
         },
         {
           url: '/projects/undo-revolution/video-6.mp4',
-          title: 'Milestone 1 prezentacja #6',
-          description: 'Prezentacja postępów prac w silniku gry.'
+          title: 'Słup ogrodzeniowy pod drut kolczasty',
+          description: 'Model 3D słupa ogrodzeniowego pod drut kolczasty — modelowany przeze mnie.'
         }
       ],
       featured: true

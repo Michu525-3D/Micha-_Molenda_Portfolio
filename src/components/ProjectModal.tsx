@@ -316,11 +316,21 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                         onClick={() => setLightboxImage({ src: resolvedSrc, title: item.title, description: item.description })}
                         className="relative w-full aspect-video bg-black overflow-hidden cursor-zoom-in"
                       >
-                        <img
-                          src={resolvedSrc}
-                          alt={item.title}
-                          className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-                        />
+                        {item.url.endsWith('.mp4') ? (
+                          <video
+                            src={resolvedSrc}
+                            muted
+                            playsInline
+                            preload="metadata"
+                            className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                          />
+                        ) : (
+                          <img
+                            src={resolvedSrc}
+                            alt={item.title}
+                            className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                          />
+                        )}
                         <span className="absolute top-2 right-2 p-1.5 rounded bg-black/60 border border-white/10 text-white opacity-0 group-hover:opacity-100 transition-opacity">
                           <Maximize2 className="w-3.5 h-3.5" />
                         </span>
@@ -477,12 +487,23 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           >
             <X className="w-6 h-6" />
           </button>
-          <img
-            src={lightboxImage.src}
-            alt={lightboxImage.title}
-            className="max-w-full max-h-[82vh] object-contain rounded-lg border border-white/10"
-            onClick={(e) => e.stopPropagation()}
-          />
+          {lightboxImage.src.endsWith('.mp4') ? (
+            <video
+              src={lightboxImage.src}
+              muted
+              playsInline
+              preload="metadata"
+              className="max-w-full max-h-[82vh] object-contain rounded-lg border border-white/10"
+              onClick={(e) => e.stopPropagation()}
+            />
+          ) : (
+            <img
+              src={lightboxImage.src}
+              alt={lightboxImage.title}
+              className="max-w-full max-h-[82vh] object-contain rounded-lg border border-white/10"
+              onClick={(e) => e.stopPropagation()}
+            />
+          )}
           <div className="mt-4 text-center max-w-2xl" onClick={(e) => e.stopPropagation()}>
             <h4 className="text-base font-semibold text-white">{lightboxImage.title}</h4>
             <p className="text-sm text-slate-400 mt-1">{lightboxImage.description}</p>
