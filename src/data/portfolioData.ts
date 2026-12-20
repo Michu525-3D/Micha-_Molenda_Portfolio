@@ -19,6 +19,7 @@ export interface Project {
       thumbnail?: string;
     }[];
   };
+  models3d?: { name: string; url: string }[];
   featured: boolean;
 }
 
@@ -89,6 +90,12 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
           { url: '/projects/biogenesis/video-5.mkv', caption: 'BioGenesis loop animation #2' }
         ]
       },
+      models3d: [
+        { name: 'Chest 1', url: '/projects/biogenesis/models/Chest_1.fbx' },
+        { name: 'Chest 2', url: '/projects/biogenesis/models/Chest_2.fbx' },
+        { name: 'Chest 3', url: '/projects/biogenesis/models/Chest_3.fbx' },
+        { name: 'Air Conditioner', url: '/projects/biogenesis/models/air_conditioner.fbx' }
+      ],
       featured: true
     },
     {
@@ -548,6 +555,12 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
           { url: '/projects/biogenesis/video-5.mkv', caption: 'Zapętlona animacja BioGenesis #2' }
         ]
       },
+      models3d: [
+        { name: 'Chest 1', url: '/projects/biogenesis/models/Chest_1.fbx' },
+        { name: 'Chest 2', url: '/projects/biogenesis/models/Chest_2.fbx' },
+        { name: 'Chest 3', url: '/projects/biogenesis/models/Chest_3.fbx' },
+        { name: 'Air Conditioner', url: '/projects/biogenesis/models/air_conditioner.fbx' }
+      ],
       featured: true
     },
     {

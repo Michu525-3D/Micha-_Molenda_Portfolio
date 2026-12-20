@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import type { Project } from '../data/portfolioData';
 import { X, Cpu, CheckCircle2, Maximize2 } from 'lucide-react';
 import { ProjectImage } from './ProjectImage';
+import { ModelViewer3D } from './ModelViewer3D';
 import { useLanguage } from '../context/LanguageContext';
 
 interface ProjectModalProps {
@@ -257,7 +258,13 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           {/* Project Details Grid */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-4 border-t border-white/10">
             
-            {/* Left Column: Title, Narrative & Scope */}
+            {project.models3d && project.models3d.length > 0 && (
+            <div className="mb-8 pb-8 border-b border-white/10">
+              <ModelViewer3D models={project.models3d} />
+            </div>
+          )}
+
+          {/* Left Column: Title, Narrative & Scope */}
             <div className="lg:col-span-8 space-y-6">
               <div>
                 <h2 className="text-2xl md:text-3xl font-extrabold text-white uppercase tracking-tight">
