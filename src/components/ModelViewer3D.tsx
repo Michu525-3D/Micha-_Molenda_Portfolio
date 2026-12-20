@@ -1,7 +1,4 @@
 import React, { useEffect, useRef, useState } from 'react';
-import * as THREE from 'three';
-import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
-import { FBXLoader } from 'three/examples/jsm/loaders/FBXLoader.js';
 import { Box, Grid, RotateCcw, RefreshCw, Layers } from 'lucide-react';
 
 export interface Model3DItem {
@@ -24,10 +21,10 @@ export const ModelViewer3D: React.FC<ModelViewer3DProps> = ({ models }) => {
   const [error, setError] = useState<string | null>(null);
   const [stats, setStats] = useState<{ vertices: number; triangles: number } | null>(null);
 
-  const controlsRef = useRef<OrbitControls | null>(null);
-  const cameraRef = useRef<THREE.PerspectiveCamera | null>(null);
-  const modelGroupRef = useRef<THREE.Group | null>(null);
-  const wireframeOverlayRef = useRef<THREE.Group | null>(null);
+  const controlsRef = useRef<any>(null);
+  const cameraRef = useRef<any>(null);
+  const modelGroupRef = useRef<any>(null);
+  const wireframeOverlayRef = useRef<any>(null);
 
   const activeModel = models[activeIndex] || models[0];
 
@@ -37,13 +34,13 @@ export const ModelViewer3D: React.FC<ModelViewer3DProps> = ({ models }) => {
     const overlay = wireframeOverlayRef.current;
     if (!group) return;
 
-    group.traverse((child) => {
-      if ((child as THREE.Mesh).isMesh) {
-        const mesh = child as THREE.Mesh;
+    group.traverse((child: any) => {
+      if (child.isMesh) {
+        const mesh = child;
         const materials = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
-        materials.forEach((mat) => {
+        materials.forEach((mat: any) => {
           if (mat && 'wireframe' in mat) {
-            (mat as THREE.MeshStandardMaterial).wireframe = viewMode === 'wireframe';
+            mat.wireframe = viewMode === 'wireframe';
             mat.needsUpdate = true;
           }
         });
@@ -71,181 +68,198 @@ export const ModelViewer3D: React.FC<ModelViewer3DProps> = ({ models }) => {
     setError(null);
     setStats(null);
 
-    const width = container.clientWidth || 800;
-    const height = container.clientHeight || 420;
-
-    const scene = new THREE.Scene();
-    scene.background = new THREE.Color('#0a0c10');
-
-    const camera = new THREE.PerspectiveCamera(45, width / height, 0.01, 1000);
-    camera.position.set(2.5, 2.0, 3.2);
-    cameraRef.current = camera;
-
-    const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
-    renderer.setSize(width, height);
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-    renderer.shadowMap.enabled = true;
-    renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.15;
-    container.innerHTML = '';
-    container.appendChild(renderer.domElement);
-
-    const controls = new OrbitControls(camera, renderer.domElement);
-    controls.enableDamping = true;
-    controls.dampingFactor = 0.06;
-    controls.autoRotate = autoRotate;
-    controls.autoRotateSpeed = 1.5;
-    controlsRef.current = controls;
-
-    // Studio Lighting
-    const ambientLight = new THREE.AmbientLight(0xffffff, 0.8);
-    scene.add(ambientLight);
-
-    const keyLight = new THREE.DirectionalLight(0xffffff, 2.0);
-    keyLight.position.set(5, 8, 6);
-    scene.add(keyLight);
-
-    const fillLight = new THREE.DirectionalLight(0x00e5ff, 0.7);
-    fillLight.position.set(-5, 3, -4);
-    scene.add(fillLight);
-
-    const rimLight = new THREE.DirectionalLight(0x7c3aed, 0.6);
-    rimLight.position.set(0, -4, -6);
-    scene.add(rimLight);
-
-    // Subtle ground grid
-    const gridHelper = new THREE.GridHelper(6, 24, 0x00e5ff, 0x1e293b);
-    (gridHelper.material as THREE.Material).opacity = 0.25;
-    (gridHelper.material as THREE.Material).transparent = true;
-    scene.add(gridHelper);
-
-    const resolvedUrl = activeModel.url.startsWith('/')
-      ? `${import.meta.env.BASE_URL}${activeModel.url.replace(/^\//, '')}`
-      : activeModel.url;
-
-    const loader = new FBXLoader();
     let isMounted = true;
-
-    loader.load(
-      resolvedUrl,
-      (fbx) => {
-        if (!isMounted) return;
-
-        // Normalize scale & center model
-        const box = new THREE.Box3().setFromObject(fbx);
-        const size = new THREE.Vector3();
-        const center = new THREE.Vector3();
-        box.getSize(size);
-        box.getCenter(center);
-
-        const maxDim = Math.max(size.x, size.y, size.z) || 1;
-        const scale = 2.0 / maxDim;
-        fbx.scale.setScalar(scale);
-
-        // Recompute box after scaling
-        const scaledBox = new THREE.Box3().setFromObject(fbx);
-        const scaledCenter = new THREE.Vector3();
-        scaledBox.getCenter(scaledCenter);
-
-        fbx.position.x -= scaledCenter.x;
-        fbx.position.z -= scaledCenter.z;
-        fbx.position.y -= scaledBox.min.y;
-
-        let vertCount = 0;
-        let triCount = 0;
-
-        // Create wireframe overlay group
-        const overlayGroup = new THREE.Group();
-        overlayGroup.position.copy(fbx.position);
-        overlayGroup.scale.copy(fbx.scale);
-        overlayGroup.visible = viewMode === 'overlay';
-
-        fbx.traverse((child) => {
-          if ((child as THREE.Mesh).isMesh) {
-            const mesh = child as THREE.Mesh;
-            const geom = mesh.geometry;
-            if (geom) {
-              vertCount += geom.attributes.position ? geom.attributes.position.count : 0;
-              triCount += geom.index ? geom.index.count / 3 : (geom.attributes.position ? geom.attributes.position.count / 3 : 0);
-
-              // Ensure visible PBR-like material if FBX has none or dark default
-              if (!mesh.material || (Array.isArray(mesh.material) && mesh.material.length === 0)) {
-                mesh.material = new THREE.MeshStandardMaterial({
-                  color: 0x94a3b8,
-                  roughness: 0.45,
-                  metalness: 0.35,
-                });
-              }
-
-              const materials = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
-              materials.forEach((mat) => {
-                if (mat && 'wireframe' in mat) {
-                  (mat as THREE.MeshStandardMaterial).wireframe = viewMode === 'wireframe';
-                }
-              });
-
-              // Wireframe overlay clone
-              const wireMat = new THREE.MeshBasicMaterial({
-                color: 0x00e5ff,
-                wireframe: true,
-                transparent: true,
-                opacity: 0.35,
-              });
-              const wireMesh = new THREE.Mesh(geom, wireMat);
-              wireMesh.position.copy(mesh.position);
-              wireMesh.rotation.copy(mesh.rotation);
-              wireMesh.scale.copy(mesh.scale);
-              overlayGroup.add(wireMesh);
-            }
-          }
-        });
-
-        modelGroupRef.current = fbx;
-        wireframeOverlayRef.current = overlayGroup;
-        scene.add(fbx);
-        scene.add(overlayGroup);
-
-        controls.target.set(0, (scaledBox.max.y - scaledBox.min.y) * 0.45, 0);
-        controls.update();
-
-        setStats({ vertices: Math.round(vertCount), triangles: Math.round(triCount) });
-        setLoading(false);
-      },
-      undefined,
-      (err) => {
-        if (!isMounted) return;
-        console.error('Error loading FBX:', err);
-        setError('Failed to load 3D model.');
-        setLoading(false);
-      }
-    );
-
-    const handleResize = () => {
-      if (!container) return;
-      const w = container.clientWidth;
-      const h = container.clientHeight;
-      if (w > 0 && h > 0) {
-        camera.aspect = w / h;
-        camera.updateProjectionMatrix();
-        renderer.setSize(w, h);
-      }
-    };
-    window.addEventListener('resize', handleResize);
-
     let animId = 0;
-    const animate = () => {
-      animId = requestAnimationFrame(animate);
-      controls.update();
-      renderer.render(scene, camera);
+    let controls: any = null;
+    let renderer: any = null;
+    let handleResize: (() => void) | null = null;
+
+    const init = async () => {
+      try {
+        const THREE: any = await import(/* @vite-ignore */ 'https://esm.sh/three@0.170.0');
+        const { OrbitControls }: any = await import(/* @vite-ignore */ 'https://esm.sh/three@0.170.0/examples/jsm/controls/OrbitControls.js');
+        const { FBXLoader }: any = await import(/* @vite-ignore */ 'https://esm.sh/three@0.170.0/examples/jsm/loaders/FBXLoader.js');
+
+        if (!isMounted || !container) return;
+
+        const width = container.clientWidth || 800;
+        const height = container.clientHeight || 420;
+
+        const scene = new THREE.Scene();
+        scene.background = new THREE.Color('#0a0c10');
+
+        const camera = new THREE.PerspectiveCamera(45, width / height, 0.01, 1000);
+        camera.position.set(2.5, 2.0, 3.2);
+        cameraRef.current = camera;
+
+        renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+        renderer.setSize(width, height);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.shadowMap.enabled = true;
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 1.15;
+        container.innerHTML = '';
+        container.appendChild(renderer.domElement);
+
+        controls = new OrbitControls(camera, renderer.domElement);
+        controls.enableDamping = true;
+        controls.dampingFactor = 0.06;
+        controls.autoRotate = autoRotate;
+        controls.autoRotateSpeed = 1.5;
+        controlsRef.current = controls;
+
+        // Studio Lighting
+        const ambientLight = new THREE.AmbientLight(0xffffff, 0.8);
+        scene.add(ambientLight);
+
+        const keyLight = new THREE.DirectionalLight(0xffffff, 2.0);
+        keyLight.position.set(5, 8, 6);
+        scene.add(keyLight);
+
+        const fillLight = new THREE.DirectionalLight(0x00e5ff, 0.7);
+        fillLight.position.set(-5, 3, -4);
+        scene.add(fillLight);
+
+        const rimLight = new THREE.DirectionalLight(0x7c3aed, 0.6);
+        rimLight.position.set(0, -4, -6);
+        scene.add(rimLight);
+
+        // Subtle ground grid
+        const gridHelper = new THREE.GridHelper(6, 24, 0x00e5ff, 0x1e293b);
+        gridHelper.material.opacity = 0.25;
+        gridHelper.material.transparent = true;
+        scene.add(gridHelper);
+
+        const resolvedUrl = activeModel.url.startsWith('/')
+          ? `${import.meta.env.BASE_URL}${activeModel.url.replace(/^\//, '')}`
+          : activeModel.url;
+
+        const loader = new FBXLoader();
+
+        loader.load(
+          resolvedUrl,
+          (fbx: any) => {
+            if (!isMounted) return;
+
+            const box = new THREE.Box3().setFromObject(fbx);
+            const size = new THREE.Vector3();
+            const center = new THREE.Vector3();
+            box.getSize(size);
+            box.getCenter(center);
+
+            const maxDim = Math.max(size.x, size.y, size.z) || 1;
+            const scale = 2.0 / maxDim;
+            fbx.scale.setScalar(scale);
+
+            const scaledBox = new THREE.Box3().setFromObject(fbx);
+            const scaledCenter = new THREE.Vector3();
+            scaledBox.getCenter(scaledCenter);
+
+            fbx.position.x -= scaledCenter.x;
+            fbx.position.z -= scaledCenter.z;
+            fbx.position.y -= scaledBox.min.y;
+
+            let vertCount = 0;
+            let triCount = 0;
+
+            const overlayGroup = new THREE.Group();
+            overlayGroup.position.copy(fbx.position);
+            overlayGroup.scale.copy(fbx.scale);
+            overlayGroup.visible = viewMode === 'overlay';
+
+            fbx.traverse((child: any) => {
+              if (child.isMesh) {
+                const mesh = child;
+                const geom = mesh.geometry;
+                if (geom) {
+                  vertCount += geom.attributes.position ? geom.attributes.position.count : 0;
+                  triCount += geom.index ? geom.index.count / 3 : (geom.attributes.position ? geom.attributes.position.count / 3 : 0);
+
+                  if (!mesh.material || (Array.isArray(mesh.material) && mesh.material.length === 0)) {
+                    mesh.material = new THREE.MeshStandardMaterial({
+                      color: 0x94a3b8,
+                      roughness: 0.45,
+                      metalness: 0.35,
+                    });
+                  }
+
+                  const materials = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+                  materials.forEach((mat: any) => {
+                    if (mat && 'wireframe' in mat) {
+                      mat.wireframe = viewMode === 'wireframe';
+                    }
+                  });
+
+                  const wireMat = new THREE.MeshBasicMaterial({
+                    color: 0x00e5ff,
+                    wireframe: true,
+                    transparent: true,
+                    opacity: 0.35,
+                  });
+                  const wireMesh = new THREE.Mesh(geom, wireMat);
+                  wireMesh.position.copy(mesh.position);
+                  wireMesh.rotation.copy(mesh.rotation);
+                  wireMesh.scale.copy(mesh.scale);
+                  overlayGroup.add(wireMesh);
+                }
+              }
+            });
+
+            modelGroupRef.current = fbx;
+            wireframeOverlayRef.current = overlayGroup;
+            scene.add(fbx);
+            scene.add(overlayGroup);
+
+            controls.target.set(0, (scaledBox.max.y - scaledBox.min.y) * 0.45, 0);
+            controls.update();
+
+            setStats({ vertices: Math.round(vertCount), triangles: Math.round(triCount) });
+            setLoading(false);
+          },
+          undefined,
+          (err: any) => {
+            if (!isMounted) return;
+            console.error('Error loading FBX:', err);
+            setError('Failed to load 3D model.');
+            setLoading(false);
+          }
+        );
+
+        handleResize = () => {
+          if (!container) return;
+          const w = container.clientWidth;
+          const h = container.clientHeight;
+          if (w > 0 && h > 0) {
+            camera.aspect = w / h;
+            camera.updateProjectionMatrix();
+            renderer.setSize(w, h);
+          }
+        };
+        window.addEventListener('resize', handleResize);
+
+        const animate = () => {
+          animId = requestAnimationFrame(animate);
+          controls.update();
+          renderer.render(scene, camera);
+        };
+        animate();
+      } catch (err) {
+        if (isMounted) {
+          console.error('Failed to initialize 3D viewer:', err);
+          setError('Failed to initialize 3D viewer.');
+          setLoading(false);
+        }
+      }
     };
-    animate();
+
+    init();
 
     return () => {
       isMounted = false;
       cancelAnimationFrame(animId);
-      window.removeEventListener('resize', handleResize);
-      controls.dispose();
-      renderer.dispose();
+      if (handleResize) window.removeEventListener('resize', handleResize);
+      if (controls) controls.dispose();
+      if (renderer) renderer.dispose();
     };
   }, [activeModel]);
 
