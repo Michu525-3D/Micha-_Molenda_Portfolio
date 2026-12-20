@@ -85,8 +85,8 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
       environmentShowcase: [
         {
           url: '/projects/biogenesis/gallery-1.jpg',
-          title: 'Part of the First Level Blockout',
-          description: 'Hard surface structural elements and early level blockout.'
+          title: 'Część blockoutu pierwszego poziomu',
+          description: 'Elementy konstrukcyjne hard-surface oraz wczesny blockout pierwszego poziomu.'
         },
         {
           url: '/projects/biogenesis/gallery-2.jpg',
@@ -107,13 +107,28 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
           url: '/projects/biogenesis/gallery-4.jpg',
           title: 'Main Reactor Room',
           description: 'The main reactor and its surrounding chamber.'
+        },
+        {
+          url: '/projects/biogenesis/trim-1.jpg',
+          title: 'Environment Trim Sheet #1',
+          description: 'Sci-fi metallic and painted panels trim sheet used across environment assets.'
+        },
+        {
+          url: '/projects/biogenesis/trim-2.jpg',
+          title: 'Environment Trim Sheet #2',
+          description: 'Architectural wall panels and vents trim sheet for modular level assembly.'
+        },
+        {
+          url: '/projects/biogenesis/trim-3.jpg',
+          title: 'Environment Trim Sheet #3',
+          description: 'Hard-surface sci-fi ceiling and emissive light strip trim sheet.'
         }
       ],
       characterAnimations: [
         {
           url: '/projects/biogenesis/video-1.mp4',
-          title: 'BioGenesis Logo Animation',
-          description: 'Animated BioGenesis logo reveal.'
+          title: 'Animacja logo BioGenesis',
+          description: 'Animacja prezentująca logo projektu BioGenesis.'
         },
         {
           url: '/projects/biogenesis/video-2.mp4',
@@ -124,16 +139,6 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
           url: '/projects/biogenesis/video-3.mp4',
           title: 'Prototypowe menu',
           description: 'Prezentacja prototypowego menu gry.'
-        },
-        {
-          url: '/projects/biogenesis/video-2.mp4',
-          title: 'Prototype Animations in Unreal Engine',
-          description: 'Prototype animations tested and implemented in Unreal Engine.'
-        },
-        {
-          url: '/projects/biogenesis/video-3.mp4',
-          title: 'Prototype Menu',
-          description: 'Prototype UI / main menu showcase.'
         },
         {
           url: '/projects/biogenesis/video-4.mkv',
@@ -610,8 +615,8 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
       environmentShowcase: [
         {
           url: '/projects/biogenesis/gallery-1.jpg',
-          title: 'Part of the First Level Blockout',
-          description: 'Hard surface structural elements and early level blockout.'
+          title: 'Część blockoutu pierwszego poziomu',
+          description: 'Elementy konstrukcyjne hard-surface oraz wczesny blockout pierwszego poziomu.'
         },
         {
           url: '/projects/biogenesis/gallery-2.jpg',
@@ -632,13 +637,28 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
           url: '/projects/biogenesis/gallery-4.jpg',
           title: 'Pomieszczenie głównego reaktora',
           description: 'Główny reaktor oraz jego pomieszczenie.'
+        },
+        {
+          url: '/projects/biogenesis/trim-1.jpg',
+          title: 'Trim Sheet Environmentu #1',
+          description: 'Trim sheet z panelami sci-fi wykorzystywany w większości modeli environmentu.'
+        },
+        {
+          url: '/projects/biogenesis/trim-2.jpg',
+          title: 'Trim Sheet Environmentu #2',
+          description: 'Trim sheet z panelami ściennymi i detalami architektonicznymi.'
+        },
+        {
+          url: '/projects/biogenesis/trim-3.jpg',
+          title: 'Trim Sheet Environmentu #3',
+          description: 'Trim sheet z elementami hard-surface i paskami świetlnymi.'
         }
       ],
       characterAnimations: [
         {
           url: '/projects/biogenesis/video-1.mp4',
-          title: 'BioGenesis Logo Animation',
-          description: 'Animated BioGenesis logo reveal.'
+          title: 'Animacja logo BioGenesis',
+          description: 'Animacja prezentująca logo projektu BioGenesis.'
         },
         {
           url: '/projects/biogenesis/video-2.mp4',
@@ -649,16 +669,6 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
           url: '/projects/biogenesis/video-3.mp4',
           title: 'Prototypowe menu',
           description: 'Prezentacja prototypowego menu gry.'
-        },
-        {
-          url: '/projects/biogenesis/video-2.mp4',
-          title: 'Prototype Animations in Unreal Engine',
-          description: 'Prototype animations tested and implemented in Unreal Engine.'
-        },
-        {
-          url: '/projects/biogenesis/video-3.mp4',
-          title: 'Prototype Menu',
-          description: 'Prototype UI / main menu showcase.'
         },
         {
           url: '/projects/biogenesis/video-4.mkv',
