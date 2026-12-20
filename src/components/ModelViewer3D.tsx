@@ -273,7 +273,7 @@ export const ModelViewer3D: React.FC<ModelViewer3DProps> = ({ models }) => {
   };
 
   return (
-    <div className="space-y-3">
+    <div className="space-y-3 max-w-2xl mx-auto">
       {/* Header & Controls */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-2">
@@ -340,7 +340,7 @@ export const ModelViewer3D: React.FC<ModelViewer3DProps> = ({ models }) => {
       )}
 
       {/* 3D Canvas Container */}
-      <div className="relative w-full h-[260px] sm:h-[300px] rounded-lg overflow-hidden border border-white/10 bg-[#0a0c10]">
+      <div className="relative w-full h-[340px] sm:h-[380px] rounded-lg overflow-hidden border border-white/10 bg-[#0a0c10]">
         <div ref={mountRef} className="w-full h-full cursor-grab active:cursor-grabbing" />
 
         {loading && (

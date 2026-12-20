@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import type { Project } from '../data/portfolioData';
 import { X, Cpu, CheckCircle2, Maximize2 } from 'lucide-react';
 import { ProjectImage } from './ProjectImage';
@@ -47,8 +48,8 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
 
   const currentDisplayImage = allImages[activeImageIndex] || allImages[0];
 
-  return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-3 md:p-6 lg:p-10 animate-in fade-in duration-200">
+  return createPortal(
+    <div className="fixed inset-0 z-[90] flex items-center justify-center p-3 md:p-6 lg:p-10 animate-in fade-in duration-200">
       {/* Backdrop */}
       <div
         className="absolute inset-0 bg-black/90 backdrop-blur-md cursor-pointer"
@@ -516,6 +517,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           </div>
         </div>
       )}
-    </div>
+    </div>,
+    document.body
   );
 };
