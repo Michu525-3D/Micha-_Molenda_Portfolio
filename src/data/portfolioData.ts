@@ -94,7 +94,13 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
         { name: 'Chest 1', url: '/projects/biogenesis/models/Chest_1.fbx' },
         { name: 'Chest 2', url: '/projects/biogenesis/models/Chest_2.fbx' },
         { name: 'Chest 3', url: '/projects/biogenesis/models/Chest_3.fbx' },
-        { name: 'Air Conditioner', url: '/projects/biogenesis/models/air_conditioner.fbx' }
+        { name: 'Air Conditioner', url: '/projects/biogenesis/models/air_conditioner.fbx' },
+        { name: 'Thermos Bottle', url: '/projects/biogenesis/models/thermos_bottle.fbx' },
+        { name: 'Cup of Coffee', url: '/projects/biogenesis/models/cup_of_coffee.fbx' },
+        { name: 'ID Card', url: '/projects/biogenesis/models/ID_card.fbx' },
+        { name: 'Warehouse Shelve', url: '/projects/biogenesis/models/warehouse_shelve.fbx' },
+        { name: 'Net', url: '/projects/biogenesis/models/net.fbx' },
+        { name: 'Tablet', url: '/projects/biogenesis/models/tablet.fbx' }
       ],
       featured: true
     },
@@ -559,7 +565,13 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
         { name: 'Chest 1', url: '/projects/biogenesis/models/Chest_1.fbx' },
         { name: 'Chest 2', url: '/projects/biogenesis/models/Chest_2.fbx' },
         { name: 'Chest 3', url: '/projects/biogenesis/models/Chest_3.fbx' },
-        { name: 'Air Conditioner', url: '/projects/biogenesis/models/air_conditioner.fbx' }
+        { name: 'Air Conditioner', url: '/projects/biogenesis/models/air_conditioner.fbx' },
+        { name: 'Thermos Bottle', url: '/projects/biogenesis/models/thermos_bottle.fbx' },
+        { name: 'Cup of Coffee', url: '/projects/biogenesis/models/cup_of_coffee.fbx' },
+        { name: 'ID Card', url: '/projects/biogenesis/models/ID_card.fbx' },
+        { name: 'Warehouse Shelve', url: '/projects/biogenesis/models/warehouse_shelve.fbx' },
+        { name: 'Net', url: '/projects/biogenesis/models/net.fbx' },
+        { name: 'Tablet', url: '/projects/biogenesis/models/tablet.fbx' }
       ],
       featured: true
     },
