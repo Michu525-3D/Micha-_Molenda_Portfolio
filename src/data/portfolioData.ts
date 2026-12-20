@@ -256,18 +256,19 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
       tools: ['Hard Surface Modeling Tool', 'Substance 3D Painter', 'Unreal Engine', 'Marmoset Toolbag'],
       images: {
         hero: '/projects/star-wars-rogue-squadron/hero.jpg',
-        gallery: [
-          { url: '/projects/star-wars-rogue-squadron/video-1.mp4', caption: 'Gameplay & flight prototype showcase #1' },
-          { url: '/projects/star-wars-rogue-squadron/video-2.mp4', caption: 'Gameplay & flight prototype showcase #2' },
-          { url: '/projects/star-wars-rogue-squadron/video-3.mp4', caption: 'Gameplay & flight prototype showcase #3' },
-          { url: '/projects/star-wars-rogue-squadron/video-4.mp4', caption: 'Gameplay & flight prototype showcase #4' },
-          { url: '/projects/star-wars-rogue-squadron/video-5.mp4', caption: 'Gameplay & flight prototype showcase #5' },
-          { url: '/projects/star-wars-rogue-squadron/video-6.mp4', caption: 'Gameplay & flight prototype showcase #6' },
-          { url: '/projects/star-wars-rogue-squadron/video-7.mp4', caption: 'Gameplay & flight prototype showcase #7' },
-          { url: '/projects/star-wars-rogue-squadron/video-8.mp4', caption: 'Gameplay & flight prototype showcase #8' },
-          { url: '/projects/star-wars-rogue-squadron/video-9.mp4', caption: 'Gameplay & flight prototype showcase #9' }
-        ]
+        gallery: []
       },
+      characterAnimations: [
+        { url: '/projects/star-wars-rogue-squadron/video-1.mp4', title: 'Gameplay & Flight Prototype #1', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
+        { url: '/projects/star-wars-rogue-squadron/video-2.mp4', title: 'Gameplay & Flight Prototype #2', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
+        { url: '/projects/star-wars-rogue-squadron/video-3.mp4', title: 'Gameplay & Flight Prototype #3', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
+        { url: '/projects/star-wars-rogue-squadron/video-4.mp4', title: 'Gameplay & Flight Prototype #4', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
+        { url: '/projects/star-wars-rogue-squadron/video-5.mp4', title: 'Gameplay & Flight Prototype #5', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
+        { url: '/projects/star-wars-rogue-squadron/video-6.mp4', title: 'Gameplay & Flight Prototype #6', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
+        { url: '/projects/star-wars-rogue-squadron/video-7.mp4', title: 'Gameplay & Flight Prototype #7', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
+        { url: '/projects/star-wars-rogue-squadron/video-8.mp4', title: 'Gameplay & Flight Prototype #8', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
+        { url: '/projects/star-wars-rogue-squadron/video-9.mp4', title: 'Gameplay & Flight Prototype #9', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' }
+      ],
       featured: true
     },
     {
@@ -819,18 +820,19 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
       tools: ['Narzędzia Hard Surface', 'Substance 3D Painter', 'Unreal Engine', 'Marmoset Toolbag'],
       images: {
         hero: '/projects/star-wars-rogue-squadron/hero.jpg',
-        gallery: [
-          { url: '/projects/star-wars-rogue-squadron/video-1.mp4', caption: 'Prezentacja prototypu i lotu #1' },
-          { url: '/projects/star-wars-rogue-squadron/video-2.mp4', caption: 'Prezentacja prototypu i lotu #2' },
-          { url: '/projects/star-wars-rogue-squadron/video-3.mp4', caption: 'Prezentacja prototypu i lotu #3' },
-          { url: '/projects/star-wars-rogue-squadron/video-4.mp4', caption: 'Prezentacja prototypu i lotu #4' },
-          { url: '/projects/star-wars-rogue-squadron/video-5.mp4', caption: 'Prezentacja prototypu i lotu #5' },
-          { url: '/projects/star-wars-rogue-squadron/video-6.mp4', caption: 'Prezentacja prototypu i lotu #6' },
-          { url: '/projects/star-wars-rogue-squadron/video-7.mp4', caption: 'Prezentacja prototypu i lotu #7' },
-          { url: '/projects/star-wars-rogue-squadron/video-8.mp4', caption: 'Prezentacja prototypu i lotu #8' },
-          { url: '/projects/star-wars-rogue-squadron/video-9.mp4', caption: 'Prezentacja prototypu i lotu #9' }
-        ]
+        gallery: []
       },
+      characterAnimations: [
+        { url: '/projects/star-wars-rogue-squadron/video-1.mp4', title: 'Prezentacja prototypu i lotu #1', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
+        { url: '/projects/star-wars-rogue-squadron/video-2.mp4', title: 'Prezentacja prototypu i lotu #2', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
+        { url: '/projects/star-wars-rogue-squadron/video-3.mp4', title: 'Prezentacja prototypu i lotu #3', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
+        { url: '/projects/star-wars-rogue-squadron/video-4.mp4', title: 'Prezentacja prototypu i lotu #4', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
+        { url: '/projects/star-wars-rogue-squadron/video-5.mp4', title: 'Prezentacja prototypu i lotu #5', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
+        { url: '/projects/star-wars-rogue-squadron/video-6.mp4', title: 'Prezentacja prototypu i lotu #6', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
+        { url: '/projects/star-wars-rogue-squadron/video-7.mp4', title: 'Prezentacja prototypu i lotu #7', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
+        { url: '/projects/star-wars-rogue-squadron/video-8.mp4', title: 'Prezentacja prototypu i lotu #8', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
+        { url: '/projects/star-wars-rogue-squadron/video-9.mp4', title: 'Prezentacja prototypu i lotu #9', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' }
+      ],
       featured: true
     },
     {
