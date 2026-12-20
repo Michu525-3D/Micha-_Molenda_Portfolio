@@ -82,7 +82,6 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
         hero: '/projects/biogenesis/hero.jpg',
         gallery: [
           { url: '/projects/biogenesis/gallery-1.jpg', caption: 'Hard surface structural elements & level mood' },
-          { url: '/projects/biogenesis/video-1.mp4', caption: 'BioGenesis logo animation' },
           { url: '/projects/biogenesis/video-2.mp4', caption: 'BioGenesis video showcase' },
           { url: '/projects/biogenesis/video-3.mp4', caption: 'BioGenesis video showcase #2' },
           { url: '/projects/biogenesis/gallery-4.jpg', caption: 'Sci-fi facility interior & hard-surface tunnel' }
@@ -106,6 +105,11 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
         }
       ],
       characterAnimations: [
+        {
+          url: '/projects/biogenesis/video-1.mp4',
+          title: 'BioGenesis Logo Animation',
+          description: 'Animated BioGenesis logo reveal.'
+        },
         {
           url: '/projects/biogenesis/video-4.mkv',
           title: 'Main Character Animation #1',
@@ -578,7 +582,6 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
         hero: '/projects/biogenesis/hero.jpg',
         gallery: [
           { url: '/projects/biogenesis/gallery-1.jpg', caption: 'Elementy konstrukcyjne hard-surface i klimat poziomu' },
-          { url: '/projects/biogenesis/video-1.mp4', caption: 'Animacja logo BioGenesis' },
           { url: '/projects/biogenesis/video-2.mp4', caption: 'Prezentacja wideo BioGenesis' },
           { url: '/projects/biogenesis/video-3.mp4', caption: 'Prezentacja wideo BioGenesis #2' },
           { url: '/projects/biogenesis/gallery-4.jpg', caption: 'Wnętrze kompleksu sci-fi i tunel hard-surface' }
@@ -602,6 +605,11 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
         }
       ],
       characterAnimations: [
+        {
+          url: '/projects/biogenesis/video-1.mp4',
+          title: 'BioGenesis Logo Animation',
+          description: 'Animated BioGenesis logo reveal.'
+        },
         {
           url: '/projects/biogenesis/video-4.mkv',
           title: 'Animacja głównej postaci #1',
