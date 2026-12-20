@@ -322,6 +322,9 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                             muted
                             playsInline
                             preload="metadata"
+                            onLoadedMetadata={(e) => {
+                              e.currentTarget.currentTime = 3;
+                            }}
                             className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                           />
                         ) : (
@@ -493,6 +496,9 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
               muted
               playsInline
               preload="metadata"
+              onLoadedMetadata={(e) => {
+                e.currentTarget.currentTime = 3;
+              }}
               className="max-w-full max-h-[82vh] object-contain rounded-lg border border-white/10"
               onClick={(e) => e.stopPropagation()}
             />
