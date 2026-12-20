@@ -76,9 +76,10 @@ export const ModelViewer3D: React.FC<ModelViewer3DProps> = ({ models }) => {
 
     const init = async () => {
       try {
-        const THREE: any = await import(/* @vite-ignore */ 'https://esm.sh/three@0.170.0');
-        const { OrbitControls }: any = await import(/* @vite-ignore */ 'https://esm.sh/three@0.170.0/examples/jsm/controls/OrbitControls.js');
-        const { FBXLoader }: any = await import(/* @vite-ignore */ 'https://esm.sh/three@0.170.0/examples/jsm/loaders/FBXLoader.js');
+        const dynamicImport = (url: string): Promise<any> => new Function('u', 'return import(u)')(url);
+        const THREE: any = await dynamicImport('https://esm.sh/three@0.170.0');
+        const { OrbitControls }: any = await dynamicImport('https://esm.sh/three@0.170.0/examples/jsm/controls/OrbitControls.js');
+        const { FBXLoader }: any = await dynamicImport('https://esm.sh/three@0.170.0/examples/jsm/loaders/FBXLoader.js');
 
         if (!isMounted || !container) return;
 
