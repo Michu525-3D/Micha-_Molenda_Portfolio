@@ -259,15 +259,14 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
         gallery: []
       },
       characterAnimations: [
-        { url: '/projects/star-wars-rogue-squadron/video-1.mp4', title: 'Gameplay & Flight Prototype #1', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
-        { url: '/projects/star-wars-rogue-squadron/video-2.mp4', title: 'Gameplay & Flight Prototype #2', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
+        { url: '/projects/star-wars-rogue-squadron/video-1.mp4', title: 'Gameplay & Flight Prototype #1', description: 'Prototype mission start.' },
+        { url: '/projects/star-wars-rogue-squadron/video-2.mp4', title: 'Gameplay & Flight Prototype #2', description: 'First camera switch.' },
         { url: '/projects/star-wars-rogue-squadron/video-3.mp4', title: 'Gameplay & Flight Prototype #3', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
-        { url: '/projects/star-wars-rogue-squadron/video-4.mp4', title: 'Gameplay & Flight Prototype #4', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
-        { url: '/projects/star-wars-rogue-squadron/video-5.mp4', title: 'Gameplay & Flight Prototype #5', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
-        { url: '/projects/star-wars-rogue-squadron/video-6.mp4', title: 'Gameplay & Flight Prototype #6', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
-        { url: '/projects/star-wars-rogue-squadron/video-7.mp4', title: 'Gameplay & Flight Prototype #7', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
-        { url: '/projects/star-wars-rogue-squadron/video-8.mp4', title: 'Gameplay & Flight Prototype #8', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' },
-        { url: '/projects/star-wars-rogue-squadron/video-9.mp4', title: 'Gameplay & Flight Prototype #9', description: 'In-engine flight mechanics and Star Wars vehicle prototype showcase.' }
+        { url: '/projects/star-wars-rogue-squadron/video-4.mp4', title: 'Gameplay & Flight Prototype #4', description: 'Prototype object destruction.' },
+        { url: '/projects/star-wars-rogue-squadron/video-5.mp4', title: 'Gameplay & Flight Prototype #5', description: 'Wings, boost and audio test.' },
+        { url: '/projects/star-wars-rogue-squadron/video-6.mp4', title: 'Gameplay & Flight Prototype #6', description: 'Second wings and engines test.' },
+        { url: '/projects/star-wars-rogue-squadron/video-7.mp4', title: 'Gameplay & Flight Prototype #7', description: 'Laser test.' },
+        { url: '/projects/star-wars-rogue-squadron/video-9.mp4', title: 'Gameplay & Flight Prototype #9', description: 'Second laser test.' }
       ],
       featured: true
     },
@@ -823,15 +822,14 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
         gallery: []
       },
       characterAnimations: [
-        { url: '/projects/star-wars-rogue-squadron/video-1.mp4', title: 'Prezentacja prototypu i lotu #1', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
-        { url: '/projects/star-wars-rogue-squadron/video-2.mp4', title: 'Prezentacja prototypu i lotu #2', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
+        { url: '/projects/star-wars-rogue-squadron/video-1.mp4', title: 'Prezentacja prototypu i lotu #1', description: 'Prototypowe rozpoczęcie misji.' },
+        { url: '/projects/star-wars-rogue-squadron/video-2.mp4', title: 'Prezentacja prototypu i lotu #2', description: 'Pierwsza zmiana kamery.' },
         { url: '/projects/star-wars-rogue-squadron/video-3.mp4', title: 'Prezentacja prototypu i lotu #3', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
-        { url: '/projects/star-wars-rogue-squadron/video-4.mp4', title: 'Prezentacja prototypu i lotu #4', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
-        { url: '/projects/star-wars-rogue-squadron/video-5.mp4', title: 'Prezentacja prototypu i lotu #5', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
-        { url: '/projects/star-wars-rogue-squadron/video-6.mp4', title: 'Prezentacja prototypu i lotu #6', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
-        { url: '/projects/star-wars-rogue-squadron/video-7.mp4', title: 'Prezentacja prototypu i lotu #7', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
-        { url: '/projects/star-wars-rogue-squadron/video-8.mp4', title: 'Prezentacja prototypu i lotu #8', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' },
-        { url: '/projects/star-wars-rogue-squadron/video-9.mp4', title: 'Prezentacja prototypu i lotu #9', description: 'Prezentacja mechaniki lotu i prototypu w silniku gry.' }
+        { url: '/projects/star-wars-rogue-squadron/video-4.mp4', title: 'Prezentacja prototypu i lotu #4', description: 'Prototypowa destrukcja obiektów.' },
+        { url: '/projects/star-wars-rogue-squadron/video-5.mp4', title: 'Prezentacja prototypu i lotu #5', description: 'Test skrzydeł, przyspieszenia oraz dźwięku.' },
+        { url: '/projects/star-wars-rogue-squadron/video-6.mp4', title: 'Prezentacja prototypu i lotu #6', description: 'Drugi test skrzydeł i silników.' },
+        { url: '/projects/star-wars-rogue-squadron/video-7.mp4', title: 'Prezentacja prototypu i lotu #7', description: 'Test laserów.' },
+        { url: '/projects/star-wars-rogue-squadron/video-9.mp4', title: 'Prezentacja prototypu i lotu #9', description: 'Drugi test laserów.' }
       ],
       featured: true
     },
