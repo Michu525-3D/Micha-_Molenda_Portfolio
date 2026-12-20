@@ -255,15 +255,15 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
             </div>
           </div>
 
-          {/* Project Details Grid */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-4 border-t border-white/10">
-            
-            {project.models3d && project.models3d.length > 0 && (
-            <div className="mb-8 pb-8 border-b border-white/10">
+          {project.models3d && project.models3d.length > 0 && (
+            <div className="pt-4 border-t border-white/10">
               <ModelViewer3D models={project.models3d} />
             </div>
           )}
 
+          {/* Project Details Grid */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-4 border-t border-white/10">
+            
           {/* Left Column: Title, Narrative & Scope */}
             <div className="lg:col-span-8 space-y-6">
               <div>
