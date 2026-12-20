@@ -42,7 +42,7 @@ export const App: React.FC = () => {
 
   return (
     <LanguageProvider>
-      <div className="min-h-screen bg-[#08080a] text-[#e2e8f0] relative selection:bg-[#00e5ff]/30 selection:text-white">
+      <div className="min-h-screen overflow-x-clip bg-[#08080a] text-[#e2e8f0] relative selection:bg-[#00e5ff]/30 selection:text-white">
         <InteractiveGrid />
         {/* Navigation */}
         <Navbar onOpenCV={openCV} isCVOpen={currentView === 'cv'} />

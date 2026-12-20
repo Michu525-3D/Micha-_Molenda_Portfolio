@@ -59,7 +59,7 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
       subtitle: 'Sci-Fi / Biological Game Project',
       category: 'Game Development / Leadership',
       badge: 'After Hours / Independent',
-      roles: ['Lead Artist', 'Lead 3D Animator', 'Lead Level Designer'],
+      roles: ['Lead Artist', 'Lead 3D Animator', 'Lead Level Designer', '3D Artist (Level & Environment Art)'],
       clientOrContext: 'Independent Game Project (After hours)',
       summary: 'A dark, atmospheric sci-fi game project focused on hard surface mechanical design blended with organic biological structures.',
       description: [
@@ -70,6 +70,7 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
         'Art direction and visual style cohesion',
         'Lead 3D animation pipelines for biological & mechanical assets',
         'Lead level design and spatial composition for gameplay clarity',
+        '3D graphics, level art, and environment art',
         'Asset optimization and LOD setups for real-time performance'
       ],
       tools: ['Unreal Engine', 'Blender / Maya', 'Substance 3D Painter', 'ZBrush'],
@@ -96,7 +97,7 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
       subtitle: 'Cybernetic Action / Narrative Game Experience',
       category: 'Game Development',
       badge: 'University Project',
-      roles: ['Game Artist', 'Environment & Props Production'],
+      roles: ['3D Artist (Level & Environment Art)', 'Game Artist', 'Environment & Props Production'],
       clientOrContext: 'University Project',
       summary: 'Action-driven game production exploring futuristic industrial environments, high-poly hard surface mechanisms, and gritty dystopian ambiance.',
       description: [
@@ -105,6 +106,7 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
       ],
       responsibilities: [
         'Hard surface prop and machinery modeling',
+        '3D graphics, level art, and environment art',
         'PBR texturing workflow with realistic wear, dirt, and decals',
         'Environment dressing and modular architectural elements',
         'Real-time material configuration and collision creation'
@@ -255,7 +257,14 @@ export const PORTFOLIO_DATA_EN: PortfolioDataset = {
         gallery: [
           { url: '/projects/furniture-visualization/gallery-1.jpg', caption: 'Contemporary living space arrangement render' },
           { url: '/projects/furniture-visualization/gallery-2.jpg', caption: 'Detailed joinery and fabric texture close-up' },
-          { url: '/projects/furniture-visualization/gallery-3.jpg', caption: 'Studio white-box lighting and material passes' }
+          { url: '/projects/furniture-visualization/gallery-3.jpg', caption: 'Studio white-box lighting and material passes' },
+          { url: '/projects/furniture-visualization/gallery-4.jpg', caption: 'Solid oak vitrine cabinet – open door studio render' },
+          { url: '/projects/furniture-visualization/gallery-5.jpg', caption: 'Solid oak vitrine cabinet – front view' },
+          { url: '/projects/furniture-visualization/gallery-6.jpg', caption: 'Solid oak vitrine cabinet – three-quarter view' },
+          { url: '/projects/furniture-visualization/gallery-7.jpg', caption: 'Solid oak chest of drawers – three-quarter view' },
+          { url: '/projects/furniture-visualization/gallery-8.jpg', caption: 'Solid oak chest of drawers – front view' },
+          { url: '/projects/furniture-visualization/gallery-9.jpg', caption: 'Solid oak sideboard with open shelf – front view' },
+          { url: '/projects/furniture-visualization/gallery-10.jpg', caption: 'Solid oak sideboard with open shelf – three-quarter view' }
         ]
       },
       featured: false
@@ -509,7 +518,7 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
       subtitle: 'Mroczny projekt gry Sci-Fi / Biopunk',
       category: 'Tworzenie Gier / Leadership',
       badge: 'Projekt Niezależny / Po godzinach',
-      roles: ['Lead Artist', 'Główny Animator 3D', 'Główny Level Designer'],
+      roles: ['Lead Artist', 'Główny Animator 3D', 'Główny Level Designer', 'Grafik 3D (Level Art & Environment Art)'],
       clientOrContext: 'Niezależny projekt gry (po godzinach)',
       summary: 'Mroczny, klimatyczny projekt gry sci-fi skupiony na precyzyjnych konstrukcjach mechanicznych hard-surface połączonych ze strukturami organicznymi.',
       description: [
@@ -520,6 +529,7 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
         'Kierunek artystyczny i zachowanie spójności stylu wizualnego',
         'Projektowanie i wdrożenie pipeline animacji 3D dla assetów mechanicznych i biologicznych',
         'Level design i kompozycja przestrzenna pod kątem czytelności rozgrywki',
+        'Grafika 3D, level art oraz environment art',
         'Optymalizacja siatek 3D i konfiguracja poziomów detali (LOD) pod kątem wydajności real-time'
       ],
       tools: ['Unreal Engine', 'Blender / Maya', 'Substance 3D Painter', 'ZBrush'],
@@ -546,7 +556,7 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
       subtitle: 'Cyberpunkowa Gra Akcji z Warstwą Fabularną',
       category: 'Tworzenie Gier',
       badge: 'Projekt Uczelniany',
-      roles: ['Game Artist', 'Produkcja Środowiska i Rekwizytów'],
+      roles: ['Grafik 3D (Level Art & Environment Art)', 'Game Artist', 'Produkcja Środowiska i Rekwizytów'],
       clientOrContext: 'Projekt Uczelniany',
       summary: 'Dynamiczna produkcja gry osadzona w futurystycznych kompleksach przemysłowych, z naciskiem na maszyny hard-surface i dystopijny klimat.',
       description: [
@@ -555,6 +565,7 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
       ],
       responsibilities: [
         'Modelowanie maszyn i rekwizytów hard-surface',
+        'Grafika 3D, level art oraz environment art',
         'Teksturowanie PBR z uwzględnieniem realistycznego zużycia, zabrudzeń i oznaczeń technicznych',
         'Dressing poziomów i modularne elementy architektury',
         'Konfiguracja materiałów w silniku gry i generowanie precyzyjnych kolizji'
@@ -702,7 +713,14 @@ export const PORTFOLIO_DATA_PL: PortfolioDataset = {
         gallery: [
           { url: '/projects/furniture-visualization/gallery-1.jpg', caption: 'Współczesna aranżacja strefy dziennej' },
           { url: '/projects/furniture-visualization/gallery-2.jpg', caption: 'Zbliżenie na detale stolarskie i fakturę tkanin' },
-          { url: '/projects/furniture-visualization/gallery-3.jpg', caption: 'Studyjne oświetlenie i testy materiałowe clay' }
+          { url: '/projects/furniture-visualization/gallery-3.jpg', caption: 'Studyjne oświetlenie i testy materiałowe clay' },
+          { url: '/projects/furniture-visualization/gallery-4.jpg', caption: 'Witryna dębowa – render studyjny z otwartymi drzwiami' },
+          { url: '/projects/furniture-visualization/gallery-5.jpg', caption: 'Witryna dębowa – widok z przodu' },
+          { url: '/projects/furniture-visualization/gallery-6.jpg', caption: 'Witryna dębowa – ujęcie 3/4' },
+          { url: '/projects/furniture-visualization/gallery-7.jpg', caption: 'Komoda dębowa – ujęcie 3/4' },
+          { url: '/projects/furniture-visualization/gallery-8.jpg', caption: 'Komoda dębowa – widok z przodu' },
+          { url: '/projects/furniture-visualization/gallery-9.jpg', caption: 'Komoda dębowa z otwartą wnęką – widok z przodu' },
+          { url: '/projects/furniture-visualization/gallery-10.jpg', caption: 'Komoda dębowa z otwartą wnęką – ujęcie 3/4' }
         ]
       },
       featured: false
